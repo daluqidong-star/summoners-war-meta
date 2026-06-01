@@ -1,0 +1,646 @@
+{
+  "30512": {
+    "name": "伏黑惠",
+    "element": "Fire"
+  },
+  "30713": {
+    "name": "厄吕西翁",
+    "element": "Wind"
+  },
+  "16811": {
+    "name": "齐天大圣",
+    "element": "Water"
+  },
+  "23711": {
+    "name": "江海",
+    "element": "Water"
+  },
+  "21811": {
+    "name": "约瑟芬",
+    "element": "Water"
+  },
+  "15713": {
+    "name": "塞阿拉",
+    "element": "Wind"
+  },
+  "15715": {
+    "name": "吉娜",
+    "element": "Dark"
+  },
+  "30613": {
+    "name": "钉崎野蔷薇",
+    "element": "Wind"
+  },
+  "28613": {
+    "name": "莱拉",
+    "element": "Wind"
+  },
+  "13812": {
+    "name": "凡妮莎",
+    "element": "Fire"
+  },
+  "21415": {
+    "name": "维瓦切尔",
+    "element": "Dark"
+  },
+  "25313": {
+    "name": "奥利弗",
+    "element": "Wind"
+  },
+  "26113": {
+    "name": "索尼娅",
+    "element": "Wind"
+  },
+  "16611": {
+    "name": "乔",
+    "element": "Water"
+  },
+  "16111": {
+    "name": "阿纳贝尔",
+    "element": "Water"
+  },
+  "15714": {
+    "name": "莱玛",
+    "element": "Light"
+  },
+  "34411": {
+    "name": "甘道夫",
+    "element": "Water"
+  },
+  "16613": {
+    "name": "雷奥",
+    "element": "Wind"
+  },
+  "31315": {
+    "name": "韦拉斯卡",
+    "element": "Dark"
+  },
+  "34615": {
+    "name": "阿拉贡",
+    "element": "Dark"
+  },
+  "15712": {
+    "name": "朱诺",
+    "element": "Fire"
+  },
+  "14034": {
+    "name": "伊休鲁",
+    "element": "Light"
+  },
+  "20512": {
+    "name": "赛克迈特",
+    "element": "Fire"
+  },
+  "19712": {
+    "name": "奥克阿诺斯",
+    "element": "Fire"
+  },
+  "25011": {
+    "name": "静",
+    "element": "Water"
+  },
+  "24714": {
+    "name": "克雷格",
+    "element": "Light"
+  },
+  "21214": {
+    "name": "尚阳",
+    "element": "Light"
+  },
+  "16614": {
+    "name": "耶格",
+    "element": "Light"
+  },
+  "16615": {
+    "name": "莱克多尔",
+    "element": "Dark"
+  },
+  "16815": {
+    "name": "六耳猕猴",
+    "element": "Dark"
+  },
+  "16813": {
+    "name": "孙行者",
+    "element": "Wind"
+  },
+  "16114": {
+    "name": "罗拉",
+    "element": "Light"
+  },
+  "18314": {
+    "name": "艳红",
+    "element": "Light"
+  },
+  "27214": {
+    "name": "科瓦尔西",
+    "element": "Light"
+  },
+  "21115": {
+    "name": "尼克斯",
+    "element": "Dark"
+  },
+  "30314": {
+    "name": "五条悟",
+    "element": "Light"
+  },
+  "32215": {
+    "name": "我妻善逸",
+    "element": "Dark"
+  },
+  "28611": {
+    "name": "伊莲",
+    "element": "Water"
+  },
+  "22611": {
+    "name": "布林沃克",
+    "element": "Water"
+  },
+  "17411": {
+    "name": "詹德拉",
+    "element": "Water"
+  },
+  "31311": {
+    "name": "拉米埃拉",
+    "element": "Water"
+  },
+  "17913": {
+    "name": "艾德娜",
+    "element": "Wind"
+  },
+  "23115": {
+    "name": "别西卜",
+    "element": "Dark"
+  },
+  "31313": {
+    "name": "奥皮纳",
+    "element": "Wind"
+  },
+  "30012": {
+    "name": "特里克斯",
+    "element": "Fire"
+  },
+  "24511": {
+    "name": "摩尔",
+    "element": "Water"
+  },
+  "17012": {
+    "name": "贝拉爵日",
+    "element": "Fire"
+  },
+  "25014": {
+    "name": "晴明",
+    "element": "Light"
+  },
+  "32112": {
+    "name": "嘴平伊之助",
+    "element": "Fire"
+  },
+  "21513": {
+    "name": "黛安娜",
+    "element": "Wind"
+  },
+  "25715": {
+    "name": "马克西米利安",
+    "element": "Dark"
+  },
+  "27715": {
+    "name": "艾沃尔",
+    "element": "Dark"
+  },
+  "22913": {
+    "name": "克里斯蒂娜",
+    "element": "Wind"
+  },
+  "27211": {
+    "name": "吉瓦拉",
+    "element": "Water"
+  },
+  "20515": {
+    "name": "奈芙蒂斯",
+    "element": "Dark"
+  },
+  "34712": {
+    "name": "莱戈拉斯",
+    "element": "Fire"
+  },
+  "16812": {
+    "name": "美猴王",
+    "element": "Fire"
+  },
+  "26813": {
+    "name": "安吉拉",
+    "element": "Wind"
+  },
+  "19215": {
+    "name": "贝拉穆斯",
+    "element": "Dark"
+  },
+  "25614": {
+    "name": "艾拉",
+    "element": "Light"
+  },
+  "23712": {
+    "name": "积云",
+    "element": "Fire"
+  },
+  "22211": {
+    "name": "阿贝罗",
+    "element": "Water"
+  },
+  "27612": {
+    "name": "卡珊德拉",
+    "element": "Fire"
+  },
+  "14712": {
+    "name": "费得海",
+    "element": "Fire"
+  },
+  "20714": {
+    "name": "有雾",
+    "element": "Light"
+  },
+  "18615": {
+    "name": "云师",
+    "element": "Dark"
+  },
+  "28915": {
+    "name": "甲秀",
+    "element": "Dark"
+  },
+  "25013": {
+    "name": "姬王",
+    "element": "Wind"
+  },
+  "33214": {
+    "name": "花郎",
+    "element": "Light"
+  },
+  "13515": {
+    "name": "汉",
+    "element": "Dark"
+  },
+  "30614": {
+    "name": "钉崎野蔷薇",
+    "element": "Light"
+  },
+  "24512": {
+    "name": "道格拉斯",
+    "element": "Fire"
+  },
+  "28911": {
+    "name": "正男",
+    "element": "Water"
+  },
+  "21514": {
+    "name": "埃莉诺",
+    "element": "Light"
+  },
+  "31912": {
+    "name": "灶门祢豆子",
+    "element": "Fire"
+  },
+  "20614": {
+    "name": "维阿杰特",
+    "element": "Light"
+  },
+  "30515": {
+    "name": "伏黑惠",
+    "element": "Dark"
+  },
+  "18315": {
+    "name": "月英",
+    "element": "Dark"
+  },
+  "23114": {
+    "name": "路西法",
+    "element": "Light"
+  },
+  "21012": {
+    "name": "拉库尼",
+    "element": "Fire"
+  },
+  "25211": {
+    "name": "娜娜",
+    "element": "Water"
+  },
+  "29112": {
+    "name": "卡埃尔和拉诺亚",
+    "element": "Fire"
+  },
+  "28315": {
+    "name": "德瓦拉扎",
+    "element": "Dark"
+  },
+  "25414": {
+    "name": "机器人-代号65",
+    "element": "Light"
+  },
+  "23512": {
+    "name": "玛莎",
+    "element": "Fire"
+  },
+  "19713": {
+    "name": "特里同",
+    "element": "Wind"
+  },
+  "18612": {
+    "name": "蚩尤",
+    "element": "Fire"
+  },
+  "28311": {
+    "name": "法尔赞亚",
+    "element": "Water"
+  },
+  "34611": {
+    "name": "阿拉贡",
+    "element": "Water"
+  },
+  "27615": {
+    "name": "卡珊德拉",
+    "element": "Dark"
+  },
+  "26114": {
+    "name": "维罗妮卡",
+    "element": "Light"
+  },
+  "21112": {
+    "name": "达佛涅斯",
+    "element": "Fire"
+  },
+  "21111": {
+    "name": "普萨玛忒",
+    "element": "Water"
+  },
+  "14714": {
+    "name": "朱丽安",
+    "element": "Light"
+  },
+  "24713": {
+    "name": "萨加尔",
+    "element": "Wind"
+  },
+  "28312": {
+    "name": "宾丹",
+    "element": "Fire"
+  },
+  "22215": {
+    "name": "佩特",
+    "element": "Dark"
+  },
+  "34212": {
+    "name": "安戈尼亚",
+    "element": "Fire"
+  },
+  "32311": {
+    "name": "基德昂",
+    "element": "Water"
+  },
+  "14615": {
+    "name": "泽拉图",
+    "element": "Dark"
+  },
+  "25911": {
+    "name": "米纳托",
+    "element": "Water"
+  },
+  "14514": {
+    "name": "埃鲁迪亚",
+    "element": "Light"
+  },
+  "27714": {
+    "name": "艾沃尔",
+    "element": "Light"
+  },
+  "24712": {
+    "name": "卡纳尔",
+    "element": "Fire"
+  },
+  "27213": {
+    "name": "斯米切尔",
+    "element": "Wind"
+  },
+  "29412": {
+    "name": "叶奈法",
+    "element": "Fire"
+  },
+  "25712": {
+    "name": "卡洛斯",
+    "element": "Fire"
+  },
+  "25115": {
+    "name": "隐形鬼",
+    "element": "Dark"
+  },
+  "25613": {
+    "name": "莱利",
+    "element": "Wind"
+  },
+  "34714": {
+    "name": "莱戈拉斯",
+    "element": "Light"
+  },
+  "29111": {
+    "name": "拉玛尔和朱迪亚",
+    "element": "Water"
+  },
+  "16612": {
+    "name": "莱卡",
+    "element": "Fire"
+  },
+  "27513": {
+    "name": "巴耶克",
+    "element": "Wind"
+  },
+  "25012": {
+    "name": "巴卫",
+    "element": "Fire"
+  },
+  "33112": {
+    "name": "风间仁",
+    "element": "Fire"
+  },
+  "23514": {
+    "name": "娜瑞莎",
+    "element": "Light"
+  },
+  "25311": {
+    "name": "迈尔斯",
+    "element": "Water"
+  },
+  "17915": {
+    "name": "克拉卡",
+    "element": "Dark"
+  },
+  "32111": {
+    "name": "嘴平伊之助",
+    "element": "Water"
+  },
+  "30315": {
+    "name": "五条悟",
+    "element": "Dark"
+  },
+  "27215": {
+    "name": "杰尼舍克",
+    "element": "Dark"
+  },
+  "33312": {
+    "name": "保罗·菲尼克斯",
+    "element": "Fire"
+  },
+  "28313": {
+    "name": "沙克拉",
+    "element": "Wind"
+  },
+  "14715": {
+    "name": "加德斯",
+    "element": "Dark"
+  },
+  "29114": {
+    "name": "米尔和格拉西亚",
+    "element": "Light"
+  },
+  "31915": {
+    "name": "灶门祢豆子",
+    "element": "Dark"
+  },
+  "21311": {
+    "name": "里诺",
+    "element": "Water"
+  },
+  "19212": {
+    "name": "泰莎丽恩",
+    "element": "Fire"
+  },
+  "27212": {
+    "name": "吉马",
+    "element": "Fire"
+  },
+  "25015": {
+    "name": "道满",
+    "element": "Dark"
+  },
+  "20513": {
+    "name": "哈索尔",
+    "element": "Wind"
+  },
+  "27512": {
+    "name": "巴耶克",
+    "element": "Fire"
+  },
+  "13814": {
+    "name": "阿卡洛玛",
+    "element": "Light"
+  },
+  "13815": {
+    "name": "特里妮蒂",
+    "element": "Dark"
+  },
+  "26111": {
+    "name": "安伯",
+    "element": "Water"
+  },
+  "18913": {
+    "name": "缇娜",
+    "element": "Wind"
+  },
+  "21114": {
+    "name": "奥伯龙",
+    "element": "Light"
+  },
+  "14414": {
+    "name": "杰拉斯",
+    "element": "Light"
+  },
+  "30311": {
+    "name": "五条悟",
+    "element": "Water"
+  },
+  "28612": {
+    "name": "布洛迪亚",
+    "element": "Fire"
+  },
+  "25413": {
+    "name": "机器人-代号92",
+    "element": "Wind"
+  },
+  "24515": {
+    "name": "万克里夫",
+    "element": "Dark"
+  },
+  "21113": {
+    "name": "伽倪墨得斯",
+    "element": "Wind"
+  },
+  "16113": {
+    "name": "夏洛特",
+    "element": "Wind"
+  },
+  "21512": {
+    "name": "海伦娜",
+    "element": "Fire"
+  },
+  "19714": {
+    "name": "庞多斯",
+    "element": "Light"
+  },
+  "33414": {
+    "name": "妮娜·威廉姆斯",
+    "element": "Light"
+  },
+  "32115": {
+    "name": "嘴平伊之助",
+    "element": "Dark"
+  },
+  "30015": {
+    "name": "妮克丝",
+    "element": "Dark"
+  },
+  "26811": {
+    "name": "阿德里亚纳",
+    "element": "Water"
+  },
+  "21211": {
+    "name": "碧波",
+    "element": "Water"
+  },
+  "30014": {
+    "name": "西尔弗",
+    "element": "Light"
+  },
+  "29115": {
+    "name": "扎德埃尔和艾皮亚",
+    "element": "Dark"
+  },
+  "20415": {
+    "name": "特贝",
+    "element": "Dark"
+  },
+  "21215": {
+    "name": "沉影",
+    "element": "Dark"
+  },
+  "15711": {
+    "name": "布拉格",
+    "element": "Water"
+  },
+  "33313": {
+    "name": "保罗·菲尼克斯",
+    "element": "Wind"
+  },
+  "26812": {
+    "name": "卢西亚",
+    "element": "Fire"
+  },
+  "31314": {
+    "name": "莫尔泰拉",
+    "element": "Light"
+  },
+  "18611": {
+    "name": "雨师",
+    "element": "Water"
+  },
+  "26913": {
+    "name": "贾德",
+    "element": "Wind"
+  }
+}

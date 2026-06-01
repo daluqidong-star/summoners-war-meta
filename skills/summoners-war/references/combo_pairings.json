@@ -1,0 +1,9179 @@
+{
+  "30713": {
+    "name": "厄吕西翁(Wind)",
+    "good_partners": [
+      {
+        "name": "积云(Fire)",
+        "winRate": 0.6486,
+        "pickTotal": 74
+      },
+      {
+        "name": "安伯(Water)",
+        "winRate": 0.5887,
+        "pickTotal": 124
+      },
+      {
+        "name": "我妻善逸(Dark)",
+        "winRate": 0.574,
+        "pickTotal": 223
+      },
+      {
+        "name": "宾丹(Fire)",
+        "winRate": 0.5675,
+        "pickTotal": 289
+      },
+      {
+        "name": "夏洛特(Wind)",
+        "winRate": 0.5652,
+        "pickTotal": 161
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "卡纳尔(Fire)",
+        "winRate": 0.3692,
+        "pickTotal": 65
+      },
+      {
+        "name": "阿贝罗(Water)",
+        "winRate": 0.3704,
+        "pickTotal": 81
+      },
+      {
+        "name": "艳红(Light)",
+        "winRate": 0.3763,
+        "pickTotal": 186
+      },
+      {
+        "name": "安戈尼亚(Fire)",
+        "winRate": 0.3846,
+        "pickTotal": 78
+      },
+      {
+        "name": "甘道夫(Water)",
+        "winRate": 0.3897,
+        "pickTotal": 349
+      }
+    ]
+  },
+  "16811": {
+    "name": "齐天大圣(Water)",
+    "good_partners": [
+      {
+        "name": "晴明(Light)",
+        "winRate": 0.6014,
+        "pickTotal": 138
+      },
+      {
+        "name": "莱玛(Light)",
+        "winRate": 0.5864,
+        "pickTotal": 324
+      },
+      {
+        "name": "萨加尔(Wind)",
+        "winRate": 0.5741,
+        "pickTotal": 54
+      },
+      {
+        "name": "费得海(Fire)",
+        "winRate": 0.5738,
+        "pickTotal": 61
+      },
+      {
+        "name": "巴耶克(Fire)",
+        "winRate": 0.5714,
+        "pickTotal": 56
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "达佛涅斯(Fire)",
+        "winRate": 0.4035,
+        "pickTotal": 57
+      },
+      {
+        "name": "拉玛尔和朱迪亚(Water)",
+        "winRate": 0.4211,
+        "pickTotal": 76
+      },
+      {
+        "name": "克雷格(Light)",
+        "winRate": 0.4259,
+        "pickTotal": 54
+      },
+      {
+        "name": "卡珊德拉(Fire)",
+        "winRate": 0.4375,
+        "pickTotal": 80
+      },
+      {
+        "name": "六耳猕猴(Dark)",
+        "winRate": 0.4438,
+        "pickTotal": 160
+      }
+    ]
+  },
+  "30512": {
+    "name": "伏黑惠(Fire)",
+    "good_partners": [
+      {
+        "name": "克雷格(Light)",
+        "winRate": 0.6477,
+        "pickTotal": 88
+      },
+      {
+        "name": "五条悟(Light)",
+        "winRate": 0.622,
+        "pickTotal": 82
+      },
+      {
+        "name": "晴明(Light)",
+        "winRate": 0.6,
+        "pickTotal": 225
+      },
+      {
+        "name": "罗拉(Light)",
+        "winRate": 0.5652,
+        "pickTotal": 138
+      },
+      {
+        "name": "艾沃尔(Dark)",
+        "winRate": 0.5492,
+        "pickTotal": 366
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "尚阳(Light)",
+        "winRate": 0.3267,
+        "pickTotal": 101
+      },
+      {
+        "name": "达佛涅斯(Fire)",
+        "winRate": 0.3667,
+        "pickTotal": 90
+      },
+      {
+        "name": "卡珊德拉(Fire)",
+        "winRate": 0.375,
+        "pickTotal": 72
+      },
+      {
+        "name": "钉崎野蔷薇(Light)",
+        "winRate": 0.3889,
+        "pickTotal": 126
+      },
+      {
+        "name": "法尔赞亚(Water)",
+        "winRate": 0.3933,
+        "pickTotal": 89
+      }
+    ]
+  },
+  "23711": {
+    "name": "江海(Water)",
+    "good_partners": [
+      {
+        "name": "月英(Dark)",
+        "winRate": 0.5938,
+        "pickTotal": 96
+      },
+      {
+        "name": "阿贝罗(Water)",
+        "winRate": 0.5915,
+        "pickTotal": 71
+      },
+      {
+        "name": "我妻善逸(Dark)",
+        "winRate": 0.5904,
+        "pickTotal": 83
+      },
+      {
+        "name": "基德昂(Water)",
+        "winRate": 0.5872,
+        "pickTotal": 109
+      },
+      {
+        "name": "莱利(Wind)",
+        "winRate": 0.5806,
+        "pickTotal": 62
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "埃鲁迪亚(Light)",
+        "winRate": 0.3151,
+        "pickTotal": 73
+      },
+      {
+        "name": "凡妮莎(Fire)",
+        "winRate": 0.3481,
+        "pickTotal": 181
+      },
+      {
+        "name": "杰拉斯(Light)",
+        "winRate": 0.3594,
+        "pickTotal": 64
+      },
+      {
+        "name": "机器人-代号65(Light)",
+        "winRate": 0.3617,
+        "pickTotal": 47
+      },
+      {
+        "name": "拉米埃拉(Water)",
+        "winRate": 0.3776,
+        "pickTotal": 98
+      }
+    ]
+  },
+  "21811": {
+    "name": "约瑟芬(Water)",
+    "good_partners": [
+      {
+        "name": "有雾(Light)",
+        "winRate": 0.6282,
+        "pickTotal": 78
+      },
+      {
+        "name": "晴明(Light)",
+        "winRate": 0.62,
+        "pickTotal": 100
+      },
+      {
+        "name": "正男(Water)",
+        "winRate": 0.62,
+        "pickTotal": 50
+      },
+      {
+        "name": "巴耶克(Fire)",
+        "winRate": 0.619,
+        "pickTotal": 42
+      },
+      {
+        "name": "巴耶克(Wind)",
+        "winRate": 0.6047,
+        "pickTotal": 43
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "莱利(Wind)",
+        "winRate": 0.3864,
+        "pickTotal": 44
+      },
+      {
+        "name": "莱戈拉斯(Fire)",
+        "winRate": 0.3902,
+        "pickTotal": 82
+      },
+      {
+        "name": "卡埃尔和拉诺亚(Fire)",
+        "winRate": 0.4043,
+        "pickTotal": 47
+      },
+      {
+        "name": "嘴平伊之助(Fire)",
+        "winRate": 0.4132,
+        "pickTotal": 121
+      },
+      {
+        "name": "艳红(Light)",
+        "winRate": 0.4167,
+        "pickTotal": 108
+      }
+    ]
+  },
+  "15715": {
+    "name": "吉娜(Dark)",
+    "good_partners": [
+      {
+        "name": "伏黑惠(Dark)",
+        "winRate": 0.6667,
+        "pickTotal": 39
+      },
+      {
+        "name": "雷奥(Wind)",
+        "winRate": 0.6559,
+        "pickTotal": 93
+      },
+      {
+        "name": "拉库尼(Fire)",
+        "winRate": 0.6486,
+        "pickTotal": 37
+      },
+      {
+        "name": "黛安娜(Wind)",
+        "winRate": 0.6458,
+        "pickTotal": 48
+      },
+      {
+        "name": "有雾(Light)",
+        "winRate": 0.6418,
+        "pickTotal": 67
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "阿卡洛玛(Light)",
+        "winRate": 0.3429,
+        "pickTotal": 35
+      },
+      {
+        "name": "詹德拉(Water)",
+        "winRate": 0.3636,
+        "pickTotal": 66
+      },
+      {
+        "name": "花郎(Light)",
+        "winRate": 0.3684,
+        "pickTotal": 57
+      },
+      {
+        "name": "月英(Dark)",
+        "winRate": 0.3836,
+        "pickTotal": 73
+      },
+      {
+        "name": "埃莉诺(Light)",
+        "winRate": 0.3922,
+        "pickTotal": 51
+      }
+    ]
+  },
+  "30613": {
+    "name": "钉崎野蔷薇(Wind)",
+    "good_partners": [
+      {
+        "name": "妮克丝(Dark)",
+        "winRate": 0.7288,
+        "pickTotal": 59
+      },
+      {
+        "name": "风间仁(Fire)",
+        "winRate": 0.6765,
+        "pickTotal": 34
+      },
+      {
+        "name": "黛安娜(Wind)",
+        "winRate": 0.629,
+        "pickTotal": 62
+      },
+      {
+        "name": "索尼娅(Wind)",
+        "winRate": 0.6197,
+        "pickTotal": 142
+      },
+      {
+        "name": "维阿杰特(Light)",
+        "winRate": 0.6176,
+        "pickTotal": 34
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "赛克迈特(Fire)",
+        "winRate": 0.3984,
+        "pickTotal": 128
+      },
+      {
+        "name": "美猴王(Fire)",
+        "winRate": 0.4091,
+        "pickTotal": 66
+      },
+      {
+        "name": "伊休鲁(Light)",
+        "winRate": 0.4167,
+        "pickTotal": 132
+      },
+      {
+        "name": "艳红(Light)",
+        "winRate": 0.4267,
+        "pickTotal": 75
+      },
+      {
+        "name": "克里斯蒂娜(Wind)",
+        "winRate": 0.4306,
+        "pickTotal": 72
+      }
+    ]
+  },
+  "15713": {
+    "name": "塞阿拉(Wind)",
+    "good_partners": [
+      {
+        "name": "米尔和格拉西亚(Light)",
+        "winRate": 0.6633,
+        "pickTotal": 98
+      },
+      {
+        "name": "有雾(Light)",
+        "winRate": 0.6322,
+        "pickTotal": 87
+      },
+      {
+        "name": "吉瓦拉(Water)",
+        "winRate": 0.6129,
+        "pickTotal": 62
+      },
+      {
+        "name": "莱玛(Light)",
+        "winRate": 0.6109,
+        "pickTotal": 257
+      },
+      {
+        "name": "黛安娜(Wind)",
+        "winRate": 0.5902,
+        "pickTotal": 61
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "费得海(Fire)",
+        "winRate": 0.3289,
+        "pickTotal": 76
+      },
+      {
+        "name": "安戈尼亚(Fire)",
+        "winRate": 0.4146,
+        "pickTotal": 41
+      },
+      {
+        "name": "莱克多尔(Dark)",
+        "winRate": 0.4182,
+        "pickTotal": 55
+      },
+      {
+        "name": "道格拉斯(Fire)",
+        "winRate": 0.4265,
+        "pickTotal": 68
+      },
+      {
+        "name": "甘道夫(Water)",
+        "winRate": 0.4322,
+        "pickTotal": 118
+      }
+    ]
+  },
+  "21415": {
+    "name": "维瓦切尔(Dark)",
+    "good_partners": [
+      {
+        "name": "道格拉斯(Fire)",
+        "winRate": 0.7258,
+        "pickTotal": 62
+      },
+      {
+        "name": "罗拉(Light)",
+        "winRate": 0.6842,
+        "pickTotal": 38
+      },
+      {
+        "name": "沉影(Dark)",
+        "winRate": 0.6667,
+        "pickTotal": 39
+      },
+      {
+        "name": "特里妮蒂(Dark)",
+        "winRate": 0.6389,
+        "pickTotal": 36
+      },
+      {
+        "name": "碧波(Water)",
+        "winRate": 0.6286,
+        "pickTotal": 35
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "拉库尼(Fire)",
+        "winRate": 0.3103,
+        "pickTotal": 29
+      },
+      {
+        "name": "泽拉图(Dark)",
+        "winRate": 0.3448,
+        "pickTotal": 29
+      },
+      {
+        "name": "安戈尼亚(Fire)",
+        "winRate": 0.3548,
+        "pickTotal": 31
+      },
+      {
+        "name": "科瓦尔西(Light)",
+        "winRate": 0.375,
+        "pickTotal": 56
+      },
+      {
+        "name": "斯米切尔(Wind)",
+        "winRate": 0.3793,
+        "pickTotal": 29
+      }
+    ]
+  },
+  "28613": {
+    "name": "莱拉(Wind)",
+    "good_partners": [
+      {
+        "name": "黛安娜(Wind)",
+        "winRate": 0.6338,
+        "pickTotal": 71
+      },
+      {
+        "name": "我妻善逸(Dark)",
+        "winRate": 0.6237,
+        "pickTotal": 93
+      },
+      {
+        "name": "艾沃尔(Light)",
+        "winRate": 0.5926,
+        "pickTotal": 54
+      },
+      {
+        "name": "海伦娜(Fire)",
+        "winRate": 0.5526,
+        "pickTotal": 38
+      },
+      {
+        "name": "莱玛(Light)",
+        "winRate": 0.5515,
+        "pickTotal": 165
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "美猴王(Fire)",
+        "winRate": 0.2432,
+        "pickTotal": 37
+      },
+      {
+        "name": "五条悟(Dark)",
+        "winRate": 0.2778,
+        "pickTotal": 36
+      },
+      {
+        "name": "艳红(Light)",
+        "winRate": 0.3208,
+        "pickTotal": 53
+      },
+      {
+        "name": "伊莲(Water)",
+        "winRate": 0.3398,
+        "pickTotal": 103
+      },
+      {
+        "name": "拉玛尔和朱迪亚(Water)",
+        "winRate": 0.3514,
+        "pickTotal": 37
+      }
+    ]
+  },
+  "13812": {
+    "name": "凡妮莎(Fire)",
+    "good_partners": [
+      {
+        "name": "米纳托(Water)",
+        "winRate": 0.7273,
+        "pickTotal": 33
+      },
+      {
+        "name": "克雷格(Light)",
+        "winRate": 0.6364,
+        "pickTotal": 33
+      },
+      {
+        "name": "杰拉斯(Light)",
+        "winRate": 0.6176,
+        "pickTotal": 34
+      },
+      {
+        "name": "基德昂(Water)",
+        "winRate": 0.6176,
+        "pickTotal": 34
+      },
+      {
+        "name": "埃莉诺(Light)",
+        "winRate": 0.6129,
+        "pickTotal": 62
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "迈尔斯(Water)",
+        "winRate": 0.3333,
+        "pickTotal": 39
+      },
+      {
+        "name": "江海(Water)",
+        "winRate": 0.3481,
+        "pickTotal": 181
+      },
+      {
+        "name": "厄吕西翁(Wind)",
+        "winRate": 0.3889,
+        "pickTotal": 54
+      },
+      {
+        "name": "阿贝罗(Water)",
+        "winRate": 0.3934,
+        "pickTotal": 61
+      },
+      {
+        "name": "灶门祢豆子(Fire)",
+        "winRate": 0.3939,
+        "pickTotal": 33
+      }
+    ]
+  },
+  "25313": {
+    "name": "奥利弗(Wind)",
+    "good_partners": [
+      {
+        "name": "汉(Dark)",
+        "winRate": 0.6875,
+        "pickTotal": 48
+      },
+      {
+        "name": "米尔和格拉西亚(Light)",
+        "winRate": 0.6765,
+        "pickTotal": 34
+      },
+      {
+        "name": "卡珊德拉(Dark)",
+        "winRate": 0.6333,
+        "pickTotal": 30
+      },
+      {
+        "name": "尚阳(Light)",
+        "winRate": 0.6092,
+        "pickTotal": 87
+      },
+      {
+        "name": "阿贝罗(Water)",
+        "winRate": 0.5862,
+        "pickTotal": 29
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "吉马(Fire)",
+        "winRate": 0.3556,
+        "pickTotal": 45
+      },
+      {
+        "name": "拉玛尔和朱迪亚(Water)",
+        "winRate": 0.3696,
+        "pickTotal": 46
+      },
+      {
+        "name": "特里克斯(Fire)",
+        "winRate": 0.3774,
+        "pickTotal": 53
+      },
+      {
+        "name": "马克西米利安(Dark)",
+        "winRate": 0.3977,
+        "pickTotal": 88
+      },
+      {
+        "name": "厄吕西翁(Wind)",
+        "winRate": 0.3986,
+        "pickTotal": 138
+      }
+    ]
+  },
+  "26113": {
+    "name": "索尼娅(Wind)",
+    "good_partners": [
+      {
+        "name": "晴明(Light)",
+        "winRate": 0.6711,
+        "pickTotal": 76
+      },
+      {
+        "name": "布林沃克(Water)",
+        "winRate": 0.6308,
+        "pickTotal": 65
+      },
+      {
+        "name": "钉崎野蔷薇(Wind)",
+        "winRate": 0.6197,
+        "pickTotal": 142
+      },
+      {
+        "name": "阿拉贡(Dark)",
+        "winRate": 0.6174,
+        "pickTotal": 115
+      },
+      {
+        "name": "萨加尔(Wind)",
+        "winRate": 0.6071,
+        "pickTotal": 28
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "奈芙蒂斯(Dark)",
+        "winRate": 0.2727,
+        "pickTotal": 33
+      },
+      {
+        "name": "美猴王(Fire)",
+        "winRate": 0.3714,
+        "pickTotal": 35
+      },
+      {
+        "name": "特里克斯(Fire)",
+        "winRate": 0.3793,
+        "pickTotal": 29
+      },
+      {
+        "name": "奥皮纳(Wind)",
+        "winRate": 0.39,
+        "pickTotal": 100
+      },
+      {
+        "name": "道格拉斯(Fire)",
+        "winRate": 0.3947,
+        "pickTotal": 38
+      }
+    ]
+  },
+  "16611": {
+    "name": "乔(Water)",
+    "good_partners": [
+      {
+        "name": "五条悟(Light)",
+        "winRate": 0.6667,
+        "pickTotal": 54
+      },
+      {
+        "name": "基德昂(Water)",
+        "winRate": 0.6333,
+        "pickTotal": 30
+      },
+      {
+        "name": "静(Water)",
+        "winRate": 0.6195,
+        "pickTotal": 113
+      },
+      {
+        "name": "布林沃克(Water)",
+        "winRate": 0.6184,
+        "pickTotal": 152
+      },
+      {
+        "name": "我妻善逸(Dark)",
+        "winRate": 0.6049,
+        "pickTotal": 81
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "花郎(Light)",
+        "winRate": 0.3125,
+        "pickTotal": 48
+      },
+      {
+        "name": "玛莎(Fire)",
+        "winRate": 0.375,
+        "pickTotal": 32
+      },
+      {
+        "name": "积云(Fire)",
+        "winRate": 0.3846,
+        "pickTotal": 26
+      },
+      {
+        "name": "嘴平伊之助(Fire)",
+        "winRate": 0.4058,
+        "pickTotal": 69
+      },
+      {
+        "name": "贝拉穆斯(Dark)",
+        "winRate": 0.4211,
+        "pickTotal": 38
+      }
+    ]
+  },
+  "15714": {
+    "name": "莱玛(Light)",
+    "good_partners": [
+      {
+        "name": "米尔和格拉西亚(Light)",
+        "winRate": 0.7179,
+        "pickTotal": 39
+      },
+      {
+        "name": "保罗·菲尼克斯(Fire)",
+        "winRate": 0.675,
+        "pickTotal": 40
+      },
+      {
+        "name": "摩尔(Water)",
+        "winRate": 0.6486,
+        "pickTotal": 37
+      },
+      {
+        "name": "巴耶克(Fire)",
+        "winRate": 0.6429,
+        "pickTotal": 28
+      },
+      {
+        "name": "吉瓦拉(Water)",
+        "winRate": 0.641,
+        "pickTotal": 39
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "美猴王(Fire)",
+        "winRate": 0.4,
+        "pickTotal": 35
+      },
+      {
+        "name": "ID25315",
+        "winRate": 0.4048,
+        "pickTotal": 42
+      },
+      {
+        "name": "加德斯(Dark)",
+        "winRate": 0.4194,
+        "pickTotal": 31
+      },
+      {
+        "name": "马克西米利安(Dark)",
+        "winRate": 0.4386,
+        "pickTotal": 57
+      },
+      {
+        "name": "安吉拉(Wind)",
+        "winRate": 0.4444,
+        "pickTotal": 27
+      }
+    ]
+  },
+  "16111": {
+    "name": "阿纳贝尔(Water)",
+    "good_partners": [
+      {
+        "name": "五条悟(Light)",
+        "winRate": 0.7403,
+        "pickTotal": 77
+      },
+      {
+        "name": "我妻善逸(Dark)",
+        "winRate": 0.6949,
+        "pickTotal": 59
+      },
+      {
+        "name": "积云(Fire)",
+        "winRate": 0.6774,
+        "pickTotal": 31
+      },
+      {
+        "name": "艾沃尔(Light)",
+        "winRate": 0.6129,
+        "pickTotal": 31
+      },
+      {
+        "name": "黛安娜(Wind)",
+        "winRate": 0.5968,
+        "pickTotal": 62
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "布林沃克(Water)",
+        "winRate": 0.3562,
+        "pickTotal": 73
+      },
+      {
+        "name": "特里克斯(Fire)",
+        "winRate": 0.3729,
+        "pickTotal": 59
+      },
+      {
+        "name": "阿拉贡(Water)",
+        "winRate": 0.4,
+        "pickTotal": 30
+      },
+      {
+        "name": "伊休鲁(Light)",
+        "winRate": 0.4286,
+        "pickTotal": 70
+      },
+      {
+        "name": "孙行者(Wind)",
+        "winRate": 0.4327,
+        "pickTotal": 171
+      }
+    ]
+  },
+  "34411": {
+    "name": "甘道夫(Water)",
+    "good_partners": [
+      {
+        "name": "道格拉斯(Fire)",
+        "winRate": 0.6538,
+        "pickTotal": 26
+      },
+      {
+        "name": "晴明(Light)",
+        "winRate": 0.6154,
+        "pickTotal": 52
+      },
+      {
+        "name": "黛安娜(Wind)",
+        "winRate": 0.5904,
+        "pickTotal": 188
+      },
+      {
+        "name": "有雾(Light)",
+        "winRate": 0.5814,
+        "pickTotal": 43
+      },
+      {
+        "name": "卡纳尔(Fire)",
+        "winRate": 0.5714,
+        "pickTotal": 35
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "艾拉(Light)",
+        "winRate": 0.32,
+        "pickTotal": 25
+      },
+      {
+        "name": "伊莲(Water)",
+        "winRate": 0.3412,
+        "pickTotal": 85
+      },
+      {
+        "name": "迈尔斯(Water)",
+        "winRate": 0.3429,
+        "pickTotal": 35
+      },
+      {
+        "name": "科瓦尔西(Light)",
+        "winRate": 0.3488,
+        "pickTotal": 43
+      },
+      {
+        "name": "尚阳(Light)",
+        "winRate": 0.3509,
+        "pickTotal": 114
+      }
+    ]
+  },
+  "34615": {
+    "name": "阿拉贡(Dark)",
+    "good_partners": [
+      {
+        "name": "汉(Dark)",
+        "winRate": 0.697,
+        "pickTotal": 33
+      },
+      {
+        "name": "晴明(Light)",
+        "winRate": 0.6444,
+        "pickTotal": 45
+      },
+      {
+        "name": "我妻善逸(Dark)",
+        "winRate": 0.6392,
+        "pickTotal": 97
+      },
+      {
+        "name": "索尼娅(Wind)",
+        "winRate": 0.6174,
+        "pickTotal": 115
+      },
+      {
+        "name": "艾沃尔(Dark)",
+        "winRate": 0.6102,
+        "pickTotal": 59
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "拉库尼(Fire)",
+        "winRate": 0.4,
+        "pickTotal": 30
+      },
+      {
+        "name": "维瓦切尔(Dark)",
+        "winRate": 0.402,
+        "pickTotal": 102
+      },
+      {
+        "name": "嘴平伊之助(Fire)",
+        "winRate": 0.4063,
+        "pickTotal": 32
+      },
+      {
+        "name": "奥利弗(Wind)",
+        "winRate": 0.4118,
+        "pickTotal": 68
+      },
+      {
+        "name": "马克西米利安(Dark)",
+        "winRate": 0.4194,
+        "pickTotal": 31
+      }
+    ]
+  },
+  "31315": {
+    "name": "韦拉斯卡(Dark)",
+    "good_partners": [
+      {
+        "name": "米纳托(Water)",
+        "winRate": 0.7097,
+        "pickTotal": 31
+      },
+      {
+        "name": "蚩尤(Fire)",
+        "winRate": 0.7027,
+        "pickTotal": 37
+      },
+      {
+        "name": "路西法(Light)",
+        "winRate": 0.629,
+        "pickTotal": 62
+      },
+      {
+        "name": "卡珊德拉(Fire)",
+        "winRate": 0.6111,
+        "pickTotal": 72
+      },
+      {
+        "name": "伏黑惠(Dark)",
+        "winRate": 0.6087,
+        "pickTotal": 92
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "美猴王(Fire)",
+        "winRate": 0.3448,
+        "pickTotal": 29
+      },
+      {
+        "name": "奥利弗(Wind)",
+        "winRate": 0.3571,
+        "pickTotal": 28
+      },
+      {
+        "name": "奥皮纳(Wind)",
+        "winRate": 0.36,
+        "pickTotal": 25
+      },
+      {
+        "name": "安戈尼亚(Fire)",
+        "winRate": 0.3889,
+        "pickTotal": 36
+      },
+      {
+        "name": "贝拉穆斯(Dark)",
+        "winRate": 0.3889,
+        "pickTotal": 36
+      }
+    ]
+  },
+  "16613": {
+    "name": "雷奥(Wind)",
+    "good_partners": [
+      {
+        "name": "基德昂(Water)",
+        "winRate": 0.7241,
+        "pickTotal": 29
+      },
+      {
+        "name": "ID34012",
+        "winRate": 0.7083,
+        "pickTotal": 24
+      },
+      {
+        "name": "汉(Dark)",
+        "winRate": 0.7,
+        "pickTotal": 30
+      },
+      {
+        "name": "克拉卡(Dark)",
+        "winRate": 0.68,
+        "pickTotal": 25
+      },
+      {
+        "name": "别西卜(Dark)",
+        "winRate": 0.6712,
+        "pickTotal": 73
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "拉米埃拉(Water)",
+        "winRate": 0.28,
+        "pickTotal": 25
+      },
+      {
+        "name": "卡珊德拉(Dark)",
+        "winRate": 0.3939,
+        "pickTotal": 33
+      },
+      {
+        "name": "孙行者(Wind)",
+        "winRate": 0.4029,
+        "pickTotal": 139
+      },
+      {
+        "name": "莱利(Wind)",
+        "winRate": 0.4211,
+        "pickTotal": 38
+      },
+      {
+        "name": "月英(Dark)",
+        "winRate": 0.4286,
+        "pickTotal": 42
+      }
+    ]
+  },
+  "20512": {
+    "name": "赛克迈特(Fire)",
+    "good_partners": [
+      {
+        "name": "晴明(Light)",
+        "winRate": 0.7407,
+        "pickTotal": 27
+      },
+      {
+        "name": "摩尔(Water)",
+        "winRate": 0.6604,
+        "pickTotal": 53
+      },
+      {
+        "name": "阿贝罗(Water)",
+        "winRate": 0.625,
+        "pickTotal": 48
+      },
+      {
+        "name": "艾德娜(Wind)",
+        "winRate": 0.5921,
+        "pickTotal": 76
+      },
+      {
+        "name": "道满(Dark)",
+        "winRate": 0.5909,
+        "pickTotal": 22
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "莱戈拉斯(Fire)",
+        "winRate": 0.2619,
+        "pickTotal": 42
+      },
+      {
+        "name": "拉玛尔和朱迪亚(Water)",
+        "winRate": 0.3143,
+        "pickTotal": 35
+      },
+      {
+        "name": "尼克斯(Dark)",
+        "winRate": 0.3333,
+        "pickTotal": 33
+      },
+      {
+        "name": "布拉格(Water)",
+        "winRate": 0.3462,
+        "pickTotal": 26
+      },
+      {
+        "name": "巴耶克(Fire)",
+        "winRate": 0.3478,
+        "pickTotal": 23
+      }
+    ]
+  },
+  "15712": {
+    "name": "朱诺(Fire)",
+    "good_partners": [
+      {
+        "name": "妮克丝(Dark)",
+        "winRate": 0.7692,
+        "pickTotal": 26
+      },
+      {
+        "name": "灶门祢豆子(Fire)",
+        "winRate": 0.6667,
+        "pickTotal": 42
+      },
+      {
+        "name": "娜娜(Water)",
+        "winRate": 0.6452,
+        "pickTotal": 31
+      },
+      {
+        "name": "尼克斯(Dark)",
+        "winRate": 0.6383,
+        "pickTotal": 47
+      },
+      {
+        "name": "有雾(Light)",
+        "winRate": 0.6364,
+        "pickTotal": 33
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "五条悟(Water)",
+        "winRate": 0.3043,
+        "pickTotal": 23
+      },
+      {
+        "name": "花郎(Light)",
+        "winRate": 0.3415,
+        "pickTotal": 41
+      },
+      {
+        "name": "卡珊德拉(Fire)",
+        "winRate": 0.3478,
+        "pickTotal": 23
+      },
+      {
+        "name": "费得海(Fire)",
+        "winRate": 0.3667,
+        "pickTotal": 30
+      },
+      {
+        "name": "美猴王(Fire)",
+        "winRate": 0.3696,
+        "pickTotal": 46
+      }
+    ]
+  },
+  "14034": {
+    "name": "伊休鲁(Light)",
+    "good_partners": [
+      {
+        "name": "罗拉(Light)",
+        "winRate": 0.7391,
+        "pickTotal": 23
+      },
+      {
+        "name": "伽倪墨得斯(Wind)",
+        "winRate": 0.6714,
+        "pickTotal": 70
+      },
+      {
+        "name": "ID29311",
+        "winRate": 0.64,
+        "pickTotal": 25
+      },
+      {
+        "name": "哈索尔(Wind)",
+        "winRate": 0.6389,
+        "pickTotal": 72
+      },
+      {
+        "name": "阿贝罗(Water)",
+        "winRate": 0.6364,
+        "pickTotal": 22
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "艾德娜(Wind)",
+        "winRate": 0.3261,
+        "pickTotal": 46
+      },
+      {
+        "name": "莱戈拉斯(Fire)",
+        "winRate": 0.3438,
+        "pickTotal": 32
+      },
+      {
+        "name": "克里斯蒂娜(Wind)",
+        "winRate": 0.3846,
+        "pickTotal": 26
+      },
+      {
+        "name": "巴卫(Fire)",
+        "winRate": 0.3864,
+        "pickTotal": 88
+      },
+      {
+        "name": "沙克拉(Wind)",
+        "winRate": 0.3913,
+        "pickTotal": 23
+      }
+    ]
+  },
+  "19712": {
+    "name": "奥克阿诺斯(Fire)",
+    "good_partners": [
+      {
+        "name": "别西卜(Dark)",
+        "winRate": 0.6667,
+        "pickTotal": 33
+      },
+      {
+        "name": "我妻善逸(Dark)",
+        "winRate": 0.641,
+        "pickTotal": 39
+      },
+      {
+        "name": "积云(Fire)",
+        "winRate": 0.6207,
+        "pickTotal": 29
+      },
+      {
+        "name": "妮娜·威廉姆斯(Light)",
+        "winRate": 0.6207,
+        "pickTotal": 29
+      },
+      {
+        "name": "马克西米利安(Dark)",
+        "winRate": 0.6094,
+        "pickTotal": 64
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "黛安娜(Wind)",
+        "winRate": 0.1739,
+        "pickTotal": 23
+      },
+      {
+        "name": "维阿杰特(Light)",
+        "winRate": 0.3191,
+        "pickTotal": 47
+      },
+      {
+        "name": "莱克多尔(Dark)",
+        "winRate": 0.3636,
+        "pickTotal": 44
+      },
+      {
+        "name": "云师(Dark)",
+        "winRate": 0.381,
+        "pickTotal": 21
+      },
+      {
+        "name": "安戈尼亚(Fire)",
+        "winRate": 0.3846,
+        "pickTotal": 26
+      }
+    ]
+  },
+  "24714": {
+    "name": "克雷格(Light)",
+    "good_partners": [
+      {
+        "name": "灶门祢豆子(Fire)",
+        "winRate": 0.7143,
+        "pickTotal": 21
+      },
+      {
+        "name": "ID14415",
+        "winRate": 0.7037,
+        "pickTotal": 27
+      },
+      {
+        "name": "万克里夫(Dark)",
+        "winRate": 0.6977,
+        "pickTotal": 43
+      },
+      {
+        "name": "云师(Dark)",
+        "winRate": 0.6957,
+        "pickTotal": 23
+      },
+      {
+        "name": "隐形鬼(Dark)",
+        "winRate": 0.6875,
+        "pickTotal": 32
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "机器人-代号92(Wind)",
+        "winRate": 0.3182,
+        "pickTotal": 22
+      },
+      {
+        "name": "ID13413",
+        "winRate": 0.35,
+        "pickTotal": 20
+      },
+      {
+        "name": "奥利弗(Wind)",
+        "winRate": 0.36,
+        "pickTotal": 25
+      },
+      {
+        "name": "ID17911",
+        "winRate": 0.36,
+        "pickTotal": 25
+      },
+      {
+        "name": "钉崎野蔷薇(Light)",
+        "winRate": 0.3636,
+        "pickTotal": 22
+      }
+    ]
+  },
+  "25011": {
+    "name": "静(Water)",
+    "good_partners": [
+      {
+        "name": "有雾(Light)",
+        "winRate": 0.7,
+        "pickTotal": 30
+      },
+      {
+        "name": "五条悟(Light)",
+        "winRate": 0.6389,
+        "pickTotal": 36
+      },
+      {
+        "name": "乔(Water)",
+        "winRate": 0.6195,
+        "pickTotal": 113
+      },
+      {
+        "name": "ID27414",
+        "winRate": 0.614,
+        "pickTotal": 57
+      },
+      {
+        "name": "我妻善逸(Dark)",
+        "winRate": 0.6071,
+        "pickTotal": 28
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "安戈尼亚(Fire)",
+        "winRate": 0.2273,
+        "pickTotal": 22
+      },
+      {
+        "name": "艾沃尔(Dark)",
+        "winRate": 0.3333,
+        "pickTotal": 21
+      },
+      {
+        "name": "摩尔(Water)",
+        "winRate": 0.3462,
+        "pickTotal": 26
+      },
+      {
+        "name": "佩特(Dark)",
+        "winRate": 0.3478,
+        "pickTotal": 23
+      },
+      {
+        "name": "泰莎丽恩(Fire)",
+        "winRate": 0.36,
+        "pickTotal": 25
+      }
+    ]
+  },
+  "21214": {
+    "name": "尚阳(Light)",
+    "good_partners": [
+      {
+        "name": "嘴平伊之助(Dark)",
+        "winRate": 0.7059,
+        "pickTotal": 34
+      },
+      {
+        "name": "艾拉(Light)",
+        "winRate": 0.6842,
+        "pickTotal": 19
+      },
+      {
+        "name": "妮娜·威廉姆斯(Light)",
+        "winRate": 0.6667,
+        "pickTotal": 33
+      },
+      {
+        "name": "我妻善逸(Dark)",
+        "winRate": 0.6364,
+        "pickTotal": 33
+      },
+      {
+        "name": "泽拉图(Dark)",
+        "winRate": 0.6364,
+        "pickTotal": 22
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "云师(Dark)",
+        "winRate": 0.2308,
+        "pickTotal": 26
+      },
+      {
+        "name": "艳红(Light)",
+        "winRate": 0.28,
+        "pickTotal": 25
+      },
+      {
+        "name": "莱戈拉斯(Fire)",
+        "winRate": 0.3056,
+        "pickTotal": 36
+      },
+      {
+        "name": "阿卡洛玛(Light)",
+        "winRate": 0.3171,
+        "pickTotal": 41
+      },
+      {
+        "name": "科瓦尔西(Light)",
+        "winRate": 0.3182,
+        "pickTotal": 22
+      }
+    ]
+  },
+  "16614": {
+    "name": "耶格(Light)",
+    "good_partners": [
+      {
+        "name": "沉影(Dark)",
+        "winRate": 0.7368,
+        "pickTotal": 19
+      },
+      {
+        "name": "娜娜(Water)",
+        "winRate": 0.6897,
+        "pickTotal": 29
+      },
+      {
+        "name": "花郎(Light)",
+        "winRate": 0.6757,
+        "pickTotal": 37
+      },
+      {
+        "name": "莱克多尔(Dark)",
+        "winRate": 0.6731,
+        "pickTotal": 52
+      },
+      {
+        "name": "ID35211",
+        "winRate": 0.65,
+        "pickTotal": 20
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "卢西亚(Fire)",
+        "winRate": 0.25,
+        "pickTotal": 20
+      },
+      {
+        "name": "汉(Dark)",
+        "winRate": 0.3,
+        "pickTotal": 20
+      },
+      {
+        "name": "嘴平伊之助(Fire)",
+        "winRate": 0.3265,
+        "pickTotal": 49
+      },
+      {
+        "name": "韦拉斯卡(Dark)",
+        "winRate": 0.3947,
+        "pickTotal": 76
+      },
+      {
+        "name": "费得海(Fire)",
+        "winRate": 0.4,
+        "pickTotal": 20
+      }
+    ]
+  },
+  "16615": {
+    "name": "莱克多尔(Dark)",
+    "good_partners": [
+      {
+        "name": "五条悟(Light)",
+        "winRate": 0.72,
+        "pickTotal": 25
+      },
+      {
+        "name": "风间仁(Fire)",
+        "winRate": 0.6957,
+        "pickTotal": 23
+      },
+      {
+        "name": "耶格(Light)",
+        "winRate": 0.6731,
+        "pickTotal": 52
+      },
+      {
+        "name": "克雷格(Light)",
+        "winRate": 0.6667,
+        "pickTotal": 18
+      },
+      {
+        "name": "艳红(Light)",
+        "winRate": 0.6667,
+        "pickTotal": 36
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "钉崎野蔷薇(Light)",
+        "winRate": 0.3077,
+        "pickTotal": 26
+      },
+      {
+        "name": "巴耶克(Wind)",
+        "winRate": 0.3333,
+        "pickTotal": 30
+      },
+      {
+        "name": "莱卡(Fire)",
+        "winRate": 0.3333,
+        "pickTotal": 18
+      },
+      {
+        "name": "奥克阿诺斯(Fire)",
+        "winRate": 0.3636,
+        "pickTotal": 44
+      },
+      {
+        "name": "美猴王(Fire)",
+        "winRate": 0.3784,
+        "pickTotal": 37
+      }
+    ]
+  },
+  "16815": {
+    "name": "六耳猕猴(Dark)",
+    "good_partners": [
+      {
+        "name": "有雾(Light)",
+        "winRate": 0.7,
+        "pickTotal": 30
+      },
+      {
+        "name": "妮娜·威廉姆斯(Light)",
+        "winRate": 0.7,
+        "pickTotal": 20
+      },
+      {
+        "name": "我妻善逸(Dark)",
+        "winRate": 0.6923,
+        "pickTotal": 26
+      },
+      {
+        "name": "ID21314",
+        "winRate": 0.6552,
+        "pickTotal": 29
+      },
+      {
+        "name": "埃莉诺(Light)",
+        "winRate": 0.6429,
+        "pickTotal": 28
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "伊莲(Water)",
+        "winRate": 0.2857,
+        "pickTotal": 21
+      },
+      {
+        "name": "安戈尼亚(Fire)",
+        "winRate": 0.3043,
+        "pickTotal": 23
+      },
+      {
+        "name": "特里克斯(Fire)",
+        "winRate": 0.3529,
+        "pickTotal": 34
+      },
+      {
+        "name": "ID14611",
+        "winRate": 0.3684,
+        "pickTotal": 19
+      },
+      {
+        "name": "拉米埃拉(Water)",
+        "winRate": 0.3704,
+        "pickTotal": 27
+      }
+    ]
+  },
+  "16813": {
+    "name": "孙行者(Wind)",
+    "good_partners": [
+      {
+        "name": "埃莉诺(Light)",
+        "winRate": 0.75,
+        "pickTotal": 24
+      },
+      {
+        "name": "卢西亚(Fire)",
+        "winRate": 0.6842,
+        "pickTotal": 19
+      },
+      {
+        "name": "嘴平伊之助(Fire)",
+        "winRate": 0.6444,
+        "pickTotal": 45
+      },
+      {
+        "name": "杰尼舍克(Dark)",
+        "winRate": 0.64,
+        "pickTotal": 25
+      },
+      {
+        "name": "晴明(Light)",
+        "winRate": 0.6119,
+        "pickTotal": 67
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "艳红(Light)",
+        "winRate": 0.2632,
+        "pickTotal": 19
+      },
+      {
+        "name": "雨师(Water)",
+        "winRate": 0.2727,
+        "pickTotal": 33
+      },
+      {
+        "name": "厄吕西翁(Wind)",
+        "winRate": 0.2821,
+        "pickTotal": 39
+      },
+      {
+        "name": "吉娜(Dark)",
+        "winRate": 0.3077,
+        "pickTotal": 26
+      },
+      {
+        "name": "ID35011",
+        "winRate": 0.3226,
+        "pickTotal": 31
+      }
+    ]
+  },
+  "16114": {
+    "name": "罗拉(Light)",
+    "good_partners": [
+      {
+        "name": "伊休鲁(Light)",
+        "winRate": 0.7391,
+        "pickTotal": 23
+      },
+      {
+        "name": "维瓦切尔(Dark)",
+        "winRate": 0.6842,
+        "pickTotal": 38
+      },
+      {
+        "name": "佩特(Dark)",
+        "winRate": 0.6667,
+        "pickTotal": 33
+      },
+      {
+        "name": "艾德娜(Wind)",
+        "winRate": 0.6667,
+        "pickTotal": 63
+      },
+      {
+        "name": "妮娜·威廉姆斯(Light)",
+        "winRate": 0.6582,
+        "pickTotal": 79
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "积云(Fire)",
+        "winRate": 0.25,
+        "pickTotal": 20
+      },
+      {
+        "name": "艳红(Light)",
+        "winRate": 0.3514,
+        "pickTotal": 37
+      },
+      {
+        "name": "莱拉(Wind)",
+        "winRate": 0.3671,
+        "pickTotal": 79
+      },
+      {
+        "name": "莱戈拉斯(Fire)",
+        "winRate": 0.3704,
+        "pickTotal": 27
+      },
+      {
+        "name": "甘道夫(Water)",
+        "winRate": 0.3729,
+        "pickTotal": 59
+      }
+    ]
+  },
+  "18314": {
+    "name": "艳红(Light)",
+    "good_partners": [
+      {
+        "name": "汉(Dark)",
+        "winRate": 0.7647,
+        "pickTotal": 17
+      },
+      {
+        "name": "米尔和格拉西亚(Light)",
+        "winRate": 0.7647,
+        "pickTotal": 17
+      },
+      {
+        "name": "哈索尔(Wind)",
+        "winRate": 0.7241,
+        "pickTotal": 29
+      },
+      {
+        "name": "有雾(Light)",
+        "winRate": 0.7045,
+        "pickTotal": 44
+      },
+      {
+        "name": "莱克多尔(Dark)",
+        "winRate": 0.6667,
+        "pickTotal": 36
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "孙行者(Wind)",
+        "winRate": 0.2632,
+        "pickTotal": 19
+      },
+      {
+        "name": "尚阳(Light)",
+        "winRate": 0.28,
+        "pickTotal": 25
+      },
+      {
+        "name": "奥伯龙(Light)",
+        "winRate": 0.2857,
+        "pickTotal": 28
+      },
+      {
+        "name": "ID33115",
+        "winRate": 0.3,
+        "pickTotal": 20
+      },
+      {
+        "name": "维瓦切尔(Dark)",
+        "winRate": 0.3158,
+        "pickTotal": 19
+      }
+    ]
+  },
+  "27214": {
+    "name": "科瓦尔西(Light)",
+    "good_partners": [
+      {
+        "name": "五条悟(Light)",
+        "winRate": 0.6818,
+        "pickTotal": 22
+      },
+      {
+        "name": "朱丽安(Light)",
+        "winRate": 0.6721,
+        "pickTotal": 61
+      },
+      {
+        "name": "布林沃克(Water)",
+        "winRate": 0.6452,
+        "pickTotal": 31
+      },
+      {
+        "name": "德瓦拉扎(Dark)",
+        "winRate": 0.6316,
+        "pickTotal": 19
+      },
+      {
+        "name": "加德斯(Dark)",
+        "winRate": 0.6316,
+        "pickTotal": 19
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "尚阳(Light)",
+        "winRate": 0.3182,
+        "pickTotal": 22
+      },
+      {
+        "name": "甘道夫(Water)",
+        "winRate": 0.3488,
+        "pickTotal": 43
+      },
+      {
+        "name": "维瓦切尔(Dark)",
+        "winRate": 0.375,
+        "pickTotal": 56
+      },
+      {
+        "name": "ID31812",
+        "winRate": 0.3929,
+        "pickTotal": 28
+      },
+      {
+        "name": "特里克斯(Fire)",
+        "winRate": 0.4074,
+        "pickTotal": 27
+      }
+    ]
+  },
+  "21115": {
+    "name": "尼克斯(Dark)",
+    "good_partners": [
+      {
+        "name": "ID26815",
+        "winRate": 0.6667,
+        "pickTotal": 33
+      },
+      {
+        "name": "隐形鬼(Dark)",
+        "winRate": 0.6667,
+        "pickTotal": 33
+      },
+      {
+        "name": "甲秀(Dark)",
+        "winRate": 0.6667,
+        "pickTotal": 30
+      },
+      {
+        "name": "马克西米利安(Dark)",
+        "winRate": 0.6458,
+        "pickTotal": 48
+      },
+      {
+        "name": "朱诺(Fire)",
+        "winRate": 0.6383,
+        "pickTotal": 47
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "巴耶克(Wind)",
+        "winRate": 0.2105,
+        "pickTotal": 19
+      },
+      {
+        "name": "阿贝罗(Water)",
+        "winRate": 0.3333,
+        "pickTotal": 18
+      },
+      {
+        "name": "赛克迈特(Fire)",
+        "winRate": 0.3333,
+        "pickTotal": 33
+      },
+      {
+        "name": "江海(Water)",
+        "winRate": 0.3962,
+        "pickTotal": 53
+      },
+      {
+        "name": "ID20514",
+        "winRate": 0.4074,
+        "pickTotal": 27
+      }
+    ]
+  },
+  "30314": {
+    "name": "五条悟(Light)",
+    "good_partners": [
+      {
+        "name": "有雾(Light)",
+        "winRate": 0.75,
+        "pickTotal": 32
+      },
+      {
+        "name": "阿纳贝尔(Water)",
+        "winRate": 0.7403,
+        "pickTotal": 77
+      },
+      {
+        "name": "妮娜·威廉姆斯(Light)",
+        "winRate": 0.7222,
+        "pickTotal": 18
+      },
+      {
+        "name": "莱克多尔(Dark)",
+        "winRate": 0.72,
+        "pickTotal": 25
+      },
+      {
+        "name": "ID26815",
+        "winRate": 0.7059,
+        "pickTotal": 17
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "朱丽安(Light)",
+        "winRate": 0.2667,
+        "pickTotal": 15
+      },
+      {
+        "name": "ID25315",
+        "winRate": 0.35,
+        "pickTotal": 20
+      },
+      {
+        "name": "艳红(Light)",
+        "winRate": 0.3571,
+        "pickTotal": 28
+      },
+      {
+        "name": "黛安娜(Wind)",
+        "winRate": 0.3913,
+        "pickTotal": 23
+      },
+      {
+        "name": "布洛迪亚(Fire)",
+        "winRate": 0.4,
+        "pickTotal": 15
+      }
+    ]
+  },
+  "32215": {
+    "name": "我妻善逸(Dark)",
+    "good_partners": [
+      {
+        "name": "隐形鬼(Dark)",
+        "winRate": 0.8571,
+        "pickTotal": 14
+      },
+      {
+        "name": "米纳托(Water)",
+        "winRate": 0.8571,
+        "pickTotal": 14
+      },
+      {
+        "name": "玛莎(Fire)",
+        "winRate": 0.8125,
+        "pickTotal": 16
+      },
+      {
+        "name": "埃莉诺(Light)",
+        "winRate": 0.7381,
+        "pickTotal": 42
+      },
+      {
+        "name": "杰尼舍克(Dark)",
+        "winRate": 0.7333,
+        "pickTotal": 15
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "贝拉爵日(Fire)",
+        "winRate": 0.2941,
+        "pickTotal": 17
+      },
+      {
+        "name": "奥利弗(Wind)",
+        "winRate": 0.3333,
+        "pickTotal": 18
+      },
+      {
+        "name": "法尔赞亚(Water)",
+        "winRate": 0.3529,
+        "pickTotal": 17
+      },
+      {
+        "name": "云师(Dark)",
+        "winRate": 0.3889,
+        "pickTotal": 18
+      },
+      {
+        "name": "ID25912",
+        "winRate": 0.3889,
+        "pickTotal": 18
+      }
+    ]
+  },
+  "28611": {
+    "name": "伊莲(Water)",
+    "good_partners": [
+      {
+        "name": "伽倪墨得斯(Wind)",
+        "winRate": 0.7059,
+        "pickTotal": 17
+      },
+      {
+        "name": "我妻善逸(Dark)",
+        "winRate": 0.6491,
+        "pickTotal": 57
+      },
+      {
+        "name": "雷奥(Wind)",
+        "winRate": 0.6136,
+        "pickTotal": 44
+      },
+      {
+        "name": "嘴平伊之助(Fire)",
+        "winRate": 0.6,
+        "pickTotal": 15
+      },
+      {
+        "name": "碧波(Water)",
+        "winRate": 0.6,
+        "pickTotal": 15
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "六耳猕猴(Dark)",
+        "winRate": 0.2857,
+        "pickTotal": 21
+      },
+      {
+        "name": "巴耶克(Wind)",
+        "winRate": 0.3182,
+        "pickTotal": 22
+      },
+      {
+        "name": "泽拉图(Dark)",
+        "winRate": 0.3333,
+        "pickTotal": 15
+      },
+      {
+        "name": "莱拉(Wind)",
+        "winRate": 0.3398,
+        "pickTotal": 103
+      },
+      {
+        "name": "甘道夫(Water)",
+        "winRate": 0.3412,
+        "pickTotal": 85
+      }
+    ]
+  },
+  "22611": {
+    "name": "布林沃克(Water)",
+    "good_partners": [
+      {
+        "name": "加德斯(Dark)",
+        "winRate": 0.7857,
+        "pickTotal": 14
+      },
+      {
+        "name": "晴明(Light)",
+        "winRate": 0.7368,
+        "pickTotal": 19
+      },
+      {
+        "name": "阿拉贡(Water)",
+        "winRate": 0.6875,
+        "pickTotal": 16
+      },
+      {
+        "name": "ID35011",
+        "winRate": 0.6842,
+        "pickTotal": 19
+      },
+      {
+        "name": "朱丽安(Light)",
+        "winRate": 0.6667,
+        "pickTotal": 18
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "嘴平伊之助(Fire)",
+        "winRate": 0.3333,
+        "pickTotal": 21
+      },
+      {
+        "name": "阿纳贝尔(Water)",
+        "winRate": 0.3562,
+        "pickTotal": 73
+      },
+      {
+        "name": "达佛涅斯(Fire)",
+        "winRate": 0.3684,
+        "pickTotal": 19
+      },
+      {
+        "name": "卡珊德拉(Fire)",
+        "winRate": 0.3913,
+        "pickTotal": 23
+      },
+      {
+        "name": "阿贝罗(Water)",
+        "winRate": 0.4,
+        "pickTotal": 15
+      }
+    ]
+  },
+  "17411": {
+    "name": "詹德拉(Water)",
+    "good_partners": [
+      {
+        "name": "玛莎(Fire)",
+        "winRate": 0.76,
+        "pickTotal": 25
+      },
+      {
+        "name": "姬王(Wind)",
+        "winRate": 0.6667,
+        "pickTotal": 15
+      },
+      {
+        "name": "卡珊德拉(Fire)",
+        "winRate": 0.6471,
+        "pickTotal": 17
+      },
+      {
+        "name": "尼克斯(Dark)",
+        "winRate": 0.6316,
+        "pickTotal": 19
+      },
+      {
+        "name": "艾德娜(Wind)",
+        "winRate": 0.6286,
+        "pickTotal": 70
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "莱克多尔(Dark)",
+        "winRate": 0.2353,
+        "pickTotal": 17
+      },
+      {
+        "name": "黛安娜(Wind)",
+        "winRate": 0.2927,
+        "pickTotal": 41
+      },
+      {
+        "name": "嘴平伊之助(Dark)",
+        "winRate": 0.32,
+        "pickTotal": 25
+      },
+      {
+        "name": "安戈尼亚(Fire)",
+        "winRate": 0.32,
+        "pickTotal": 25
+      },
+      {
+        "name": "隐形鬼(Dark)",
+        "winRate": 0.3333,
+        "pickTotal": 18
+      }
+    ]
+  },
+  "31311": {
+    "name": "拉米埃拉(Water)",
+    "good_partners": [
+      {
+        "name": "隐形鬼(Dark)",
+        "winRate": 0.7895,
+        "pickTotal": 19
+      },
+      {
+        "name": "卡珊德拉(Fire)",
+        "winRate": 0.7778,
+        "pickTotal": 18
+      },
+      {
+        "name": "云师(Dark)",
+        "winRate": 0.7667,
+        "pickTotal": 30
+      },
+      {
+        "name": "妮娜·威廉姆斯(Light)",
+        "winRate": 0.7619,
+        "pickTotal": 21
+      },
+      {
+        "name": "马克西米利安(Dark)",
+        "winRate": 0.7073,
+        "pickTotal": 41
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "艾德娜(Wind)",
+        "winRate": 0.1765,
+        "pickTotal": 17
+      },
+      {
+        "name": "凡妮莎(Fire)",
+        "winRate": 0.25,
+        "pickTotal": 16
+      },
+      {
+        "name": "雷奥(Wind)",
+        "winRate": 0.28,
+        "pickTotal": 25
+      },
+      {
+        "name": "耶格(Light)",
+        "winRate": 0.2857,
+        "pickTotal": 14
+      },
+      {
+        "name": "阿拉贡(Dark)",
+        "winRate": 0.2941,
+        "pickTotal": 17
+      }
+    ]
+  },
+  "31313": {
+    "name": "奥皮纳(Wind)",
+    "good_partners": [
+      {
+        "name": "贝拉穆斯(Dark)",
+        "winRate": 0.8125,
+        "pickTotal": 16
+      },
+      {
+        "name": "晴明(Light)",
+        "winRate": 0.6977,
+        "pickTotal": 43
+      },
+      {
+        "name": "卡纳尔(Fire)",
+        "winRate": 0.6923,
+        "pickTotal": 13
+      },
+      {
+        "name": "ID28913",
+        "winRate": 0.6875,
+        "pickTotal": 16
+      },
+      {
+        "name": "艾沃尔(Light)",
+        "winRate": 0.6667,
+        "pickTotal": 21
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "莱戈拉斯(Fire)",
+        "winRate": 0.28,
+        "pickTotal": 25
+      },
+      {
+        "name": "朱丽安(Light)",
+        "winRate": 0.2857,
+        "pickTotal": 14
+      },
+      {
+        "name": "卡珊德拉(Fire)",
+        "winRate": 0.3043,
+        "pickTotal": 23
+      },
+      {
+        "name": "艾沃尔(Dark)",
+        "winRate": 0.3125,
+        "pickTotal": 16
+      },
+      {
+        "name": "ID13811",
+        "winRate": 0.3333,
+        "pickTotal": 12
+      }
+    ]
+  },
+  "17913": {
+    "name": "艾德娜(Wind)",
+    "good_partners": [
+      {
+        "name": "玛莎(Fire)",
+        "winRate": 0.7273,
+        "pickTotal": 22
+      },
+      {
+        "name": "艾沃尔(Light)",
+        "winRate": 0.7222,
+        "pickTotal": 18
+      },
+      {
+        "name": "艾沃尔(Dark)",
+        "winRate": 0.717,
+        "pickTotal": 53
+      },
+      {
+        "name": "西尔弗(Light)",
+        "winRate": 0.7143,
+        "pickTotal": 21
+      },
+      {
+        "name": "贝拉爵日(Fire)",
+        "winRate": 0.7143,
+        "pickTotal": 21
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "拉米埃拉(Water)",
+        "winRate": 0.1765,
+        "pickTotal": 17
+      },
+      {
+        "name": "达佛涅斯(Fire)",
+        "winRate": 0.2941,
+        "pickTotal": 17
+      },
+      {
+        "name": "伊休鲁(Light)",
+        "winRate": 0.3261,
+        "pickTotal": 46
+      },
+      {
+        "name": "孙行者(Wind)",
+        "winRate": 0.36,
+        "pickTotal": 25
+      },
+      {
+        "name": "别西卜(Dark)",
+        "winRate": 0.3667,
+        "pickTotal": 30
+      }
+    ]
+  },
+  "23115": {
+    "name": "别西卜(Dark)",
+    "good_partners": [
+      {
+        "name": "普萨玛忒(Water)",
+        "winRate": 0.8,
+        "pickTotal": 20
+      },
+      {
+        "name": "卡埃尔和拉诺亚(Fire)",
+        "winRate": 0.7692,
+        "pickTotal": 13
+      },
+      {
+        "name": "拉玛尔和朱迪亚(Water)",
+        "winRate": 0.75,
+        "pickTotal": 16
+      },
+      {
+        "name": "阿贝罗(Water)",
+        "winRate": 0.6923,
+        "pickTotal": 13
+      },
+      {
+        "name": "阿拉贡(Water)",
+        "winRate": 0.6842,
+        "pickTotal": 38
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "马克西米利安(Dark)",
+        "winRate": 0.3,
+        "pickTotal": 30
+      },
+      {
+        "name": "费得海(Fire)",
+        "winRate": 0.3125,
+        "pickTotal": 16
+      },
+      {
+        "name": "摩尔(Water)",
+        "winRate": 0.3226,
+        "pickTotal": 31
+      },
+      {
+        "name": "艾德娜(Wind)",
+        "winRate": 0.3667,
+        "pickTotal": 30
+      },
+      {
+        "name": "尚阳(Light)",
+        "winRate": 0.375,
+        "pickTotal": 16
+      }
+    ]
+  },
+  "30012": {
+    "name": "特里克斯(Fire)",
+    "good_partners": [
+      {
+        "name": "黛安娜(Wind)",
+        "winRate": 0.6667,
+        "pickTotal": 12
+      },
+      {
+        "name": "莱玛(Light)",
+        "winRate": 0.625,
+        "pickTotal": 16
+      },
+      {
+        "name": "宾丹(Fire)",
+        "winRate": 0.625,
+        "pickTotal": 24
+      },
+      {
+        "name": "奈芙蒂斯(Dark)",
+        "winRate": 0.6,
+        "pickTotal": 15
+      },
+      {
+        "name": "乔(Water)",
+        "winRate": 0.5926,
+        "pickTotal": 27
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "风间仁(Fire)",
+        "winRate": 0.2727,
+        "pickTotal": 11
+      },
+      {
+        "name": "耶格(Light)",
+        "winRate": 0.2857,
+        "pickTotal": 14
+      },
+      {
+        "name": "玛莎(Fire)",
+        "winRate": 0.3125,
+        "pickTotal": 16
+      },
+      {
+        "name": "ID29212",
+        "winRate": 0.3478,
+        "pickTotal": 23
+      },
+      {
+        "name": "六耳猕猴(Dark)",
+        "winRate": 0.3529,
+        "pickTotal": 34
+      }
+    ]
+  },
+  "17012": {
+    "name": "贝拉爵日(Fire)",
+    "good_partners": [
+      {
+        "name": "姬王(Wind)",
+        "winRate": 0.7778,
+        "pickTotal": 18
+      },
+      {
+        "name": "泰莎丽恩(Fire)",
+        "winRate": 0.7143,
+        "pickTotal": 14
+      },
+      {
+        "name": "艾德娜(Wind)",
+        "winRate": 0.7143,
+        "pickTotal": 21
+      },
+      {
+        "name": "米纳托(Water)",
+        "winRate": 0.6667,
+        "pickTotal": 15
+      },
+      {
+        "name": "阿贝罗(Water)",
+        "winRate": 0.6538,
+        "pickTotal": 26
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "尚阳(Light)",
+        "winRate": 0.25,
+        "pickTotal": 16
+      },
+      {
+        "name": "五条悟(Water)",
+        "winRate": 0.2727,
+        "pickTotal": 11
+      },
+      {
+        "name": "佩特(Dark)",
+        "winRate": 0.2778,
+        "pickTotal": 18
+      },
+      {
+        "name": "卡埃尔和拉诺亚(Fire)",
+        "winRate": 0.2857,
+        "pickTotal": 14
+      },
+      {
+        "name": "我妻善逸(Dark)",
+        "winRate": 0.2941,
+        "pickTotal": 17
+      }
+    ]
+  },
+  "24511": {
+    "name": "摩尔(Water)",
+    "good_partners": [
+      {
+        "name": "五条悟(Light)",
+        "winRate": 0.7692,
+        "pickTotal": 13
+      },
+      {
+        "name": "云师(Dark)",
+        "winRate": 0.7059,
+        "pickTotal": 17
+      },
+      {
+        "name": "拉米埃拉(Water)",
+        "winRate": 0.6981,
+        "pickTotal": 53
+      },
+      {
+        "name": "赛克迈特(Fire)",
+        "winRate": 0.6604,
+        "pickTotal": 53
+      },
+      {
+        "name": "莱玛(Light)",
+        "winRate": 0.6486,
+        "pickTotal": 37
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "布拉格(Water)",
+        "winRate": 0.2308,
+        "pickTotal": 13
+      },
+      {
+        "name": "维阿杰特(Light)",
+        "winRate": 0.2308,
+        "pickTotal": 13
+      },
+      {
+        "name": "卡珊德拉(Fire)",
+        "winRate": 0.2857,
+        "pickTotal": 14
+      },
+      {
+        "name": "阿纳贝尔(Water)",
+        "winRate": 0.32,
+        "pickTotal": 25
+      },
+      {
+        "name": "别西卜(Dark)",
+        "winRate": 0.3226,
+        "pickTotal": 31
+      }
+    ]
+  },
+  "25014": {
+    "name": "晴明(Light)",
+    "good_partners": [
+      {
+        "name": "ID30715",
+        "winRate": 0.8333,
+        "pickTotal": 12
+      },
+      {
+        "name": "五条悟(Light)",
+        "winRate": 0.8182,
+        "pickTotal": 11
+      },
+      {
+        "name": "赛克迈特(Fire)",
+        "winRate": 0.7407,
+        "pickTotal": 27
+      },
+      {
+        "name": "ID27414",
+        "winRate": 0.7368,
+        "pickTotal": 19
+      },
+      {
+        "name": "布林沃克(Water)",
+        "winRate": 0.7368,
+        "pickTotal": 19
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "克雷格(Light)",
+        "winRate": 0.3333,
+        "pickTotal": 12
+      },
+      {
+        "name": "嘴平伊之助(Fire)",
+        "winRate": 0.3571,
+        "pickTotal": 14
+      },
+      {
+        "name": "正男(Water)",
+        "winRate": 0.3684,
+        "pickTotal": 19
+      },
+      {
+        "name": "艾德娜(Wind)",
+        "winRate": 0.3846,
+        "pickTotal": 13
+      },
+      {
+        "name": "卡纳尔(Fire)",
+        "winRate": 0.4,
+        "pickTotal": 10
+      }
+    ]
+  },
+  "32112": {
+    "name": "嘴平伊之助(Fire)",
+    "good_partners": [
+      {
+        "name": "艾沃尔(Light)",
+        "winRate": 0.8,
+        "pickTotal": 10
+      },
+      {
+        "name": "黛安娜(Wind)",
+        "winRate": 0.75,
+        "pickTotal": 16
+      },
+      {
+        "name": "ID26815",
+        "winRate": 0.7,
+        "pickTotal": 10
+      },
+      {
+        "name": "雷奥(Wind)",
+        "winRate": 0.6538,
+        "pickTotal": 26
+      },
+      {
+        "name": "孙行者(Wind)",
+        "winRate": 0.6444,
+        "pickTotal": 45
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "姬王(Wind)",
+        "winRate": 0.2857,
+        "pickTotal": 14
+      },
+      {
+        "name": "正男(Water)",
+        "winRate": 0.3077,
+        "pickTotal": 13
+      },
+      {
+        "name": "安戈尼亚(Fire)",
+        "winRate": 0.3125,
+        "pickTotal": 16
+      },
+      {
+        "name": "拉米埃拉(Water)",
+        "winRate": 0.3125,
+        "pickTotal": 16
+      },
+      {
+        "name": "吉娜(Dark)",
+        "winRate": 0.3158,
+        "pickTotal": 19
+      }
+    ]
+  },
+  "21513": {
+    "name": "黛安娜(Wind)",
+    "good_partners": [
+      {
+        "name": "美猴王(Fire)",
+        "winRate": 0.7727,
+        "pickTotal": 22
+      },
+      {
+        "name": "嘴平伊之助(Fire)",
+        "winRate": 0.75,
+        "pickTotal": 16
+      },
+      {
+        "name": "米纳托(Water)",
+        "winRate": 0.7333,
+        "pickTotal": 15
+      },
+      {
+        "name": "娜娜(Water)",
+        "winRate": 0.6957,
+        "pickTotal": 23
+      },
+      {
+        "name": "特里克斯(Fire)",
+        "winRate": 0.6667,
+        "pickTotal": 12
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "奥克阿诺斯(Fire)",
+        "winRate": 0.1739,
+        "pickTotal": 23
+      },
+      {
+        "name": "萨加尔(Wind)",
+        "winRate": 0.2727,
+        "pickTotal": 11
+      },
+      {
+        "name": "贝拉穆斯(Dark)",
+        "winRate": 0.2727,
+        "pickTotal": 22
+      },
+      {
+        "name": "詹德拉(Water)",
+        "winRate": 0.2927,
+        "pickTotal": 41
+      },
+      {
+        "name": "莱戈拉斯(Fire)",
+        "winRate": 0.35,
+        "pickTotal": 20
+      }
+    ]
+  },
+  "25715": {
+    "name": "马克西米利安(Dark)",
+    "good_partners": [
+      {
+        "name": "娜瑞莎(Light)",
+        "winRate": 0.8182,
+        "pickTotal": 11
+      },
+      {
+        "name": "宾丹(Fire)",
+        "winRate": 0.7692,
+        "pickTotal": 13
+      },
+      {
+        "name": "路西法(Light)",
+        "winRate": 0.75,
+        "pickTotal": 12
+      },
+      {
+        "name": "维瓦切尔(Dark)",
+        "winRate": 0.7368,
+        "pickTotal": 19
+      },
+      {
+        "name": "艾沃尔(Dark)",
+        "winRate": 0.7073,
+        "pickTotal": 41
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "别西卜(Dark)",
+        "winRate": 0.3,
+        "pickTotal": 30
+      },
+      {
+        "name": "埃鲁迪亚(Light)",
+        "winRate": 0.3125,
+        "pickTotal": 16
+      },
+      {
+        "name": "约瑟芬(Water)",
+        "winRate": 0.3636,
+        "pickTotal": 33
+      },
+      {
+        "name": "乔(Water)",
+        "winRate": 0.3636,
+        "pickTotal": 11
+      },
+      {
+        "name": "奥利弗(Wind)",
+        "winRate": 0.3977,
+        "pickTotal": 88
+      }
+    ]
+  },
+  "27715": {
+    "name": "艾沃尔(Dark)",
+    "good_partners": [
+      {
+        "name": "卡洛斯(Fire)",
+        "winRate": 0.8182,
+        "pickTotal": 22
+      },
+      {
+        "name": "艾德娜(Wind)",
+        "winRate": 0.717,
+        "pickTotal": 53
+      },
+      {
+        "name": "道格拉斯(Fire)",
+        "winRate": 0.7143,
+        "pickTotal": 14
+      },
+      {
+        "name": "ID34012",
+        "winRate": 0.7143,
+        "pickTotal": 21
+      },
+      {
+        "name": "马克西米利安(Dark)",
+        "winRate": 0.7073,
+        "pickTotal": 41
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "莱卡(Fire)",
+        "winRate": 0.2308,
+        "pickTotal": 13
+      },
+      {
+        "name": "达佛涅斯(Fire)",
+        "winRate": 0.2941,
+        "pickTotal": 17
+      },
+      {
+        "name": "摩尔(Water)",
+        "winRate": 0.3,
+        "pickTotal": 10
+      },
+      {
+        "name": "奥皮纳(Wind)",
+        "winRate": 0.3125,
+        "pickTotal": 16
+      },
+      {
+        "name": "ID22214",
+        "winRate": 0.3333,
+        "pickTotal": 12
+      }
+    ]
+  },
+  "22913": {
+    "name": "克里斯蒂娜(Wind)",
+    "good_partners": [
+      {
+        "name": "赛克迈特(Fire)",
+        "winRate": 0.8125,
+        "pickTotal": 16
+      },
+      {
+        "name": "娜娜(Water)",
+        "winRate": 0.7647,
+        "pickTotal": 17
+      },
+      {
+        "name": "安戈尼亚(Fire)",
+        "winRate": 0.75,
+        "pickTotal": 12
+      },
+      {
+        "name": "安伯(Water)",
+        "winRate": 0.7,
+        "pickTotal": 10
+      },
+      {
+        "name": "伊莲(Water)",
+        "winRate": 0.6667,
+        "pickTotal": 12
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "达佛涅斯(Fire)",
+        "winRate": 0.2308,
+        "pickTotal": 13
+      },
+      {
+        "name": "奥克阿诺斯(Fire)",
+        "winRate": 0.2308,
+        "pickTotal": 13
+      },
+      {
+        "name": "米纳托(Water)",
+        "winRate": 0.3333,
+        "pickTotal": 9
+      },
+      {
+        "name": "ID14412",
+        "winRate": 0.3636,
+        "pickTotal": 11
+      },
+      {
+        "name": "嘴平伊之助(Fire)",
+        "winRate": 0.3636,
+        "pickTotal": 11
+      }
+    ]
+  },
+  "27211": {
+    "name": "吉瓦拉(Water)",
+    "good_partners": [
+      {
+        "name": "ID31914",
+        "winRate": 0.7778,
+        "pickTotal": 9
+      },
+      {
+        "name": "ID27414",
+        "winRate": 0.7647,
+        "pickTotal": 34
+      },
+      {
+        "name": "西尔弗(Light)",
+        "winRate": 0.75,
+        "pickTotal": 12
+      },
+      {
+        "name": "ID21314",
+        "winRate": 0.7143,
+        "pickTotal": 14
+      },
+      {
+        "name": "隐形鬼(Dark)",
+        "winRate": 0.6667,
+        "pickTotal": 9
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "甘道夫(Water)",
+        "winRate": 0.1,
+        "pickTotal": 10
+      },
+      {
+        "name": "积云(Fire)",
+        "winRate": 0.2727,
+        "pickTotal": 11
+      },
+      {
+        "name": "六耳猕猴(Dark)",
+        "winRate": 0.3125,
+        "pickTotal": 16
+      },
+      {
+        "name": "卡珊德拉(Fire)",
+        "winRate": 0.3421,
+        "pickTotal": 38
+      },
+      {
+        "name": "孙行者(Wind)",
+        "winRate": 0.3846,
+        "pickTotal": 13
+      }
+    ]
+  },
+  "20515": {
+    "name": "奈芙蒂斯(Dark)",
+    "good_partners": [
+      {
+        "name": "艾德娜(Wind)",
+        "winRate": 0.68,
+        "pickTotal": 25
+      },
+      {
+        "name": "蚩尤(Fire)",
+        "winRate": 0.6429,
+        "pickTotal": 14
+      },
+      {
+        "name": "阿纳贝尔(Water)",
+        "winRate": 0.6429,
+        "pickTotal": 14
+      },
+      {
+        "name": "朱诺(Fire)",
+        "winRate": 0.6364,
+        "pickTotal": 11
+      },
+      {
+        "name": "ID24514",
+        "winRate": 0.6364,
+        "pickTotal": 11
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "莱戈拉斯(Fire)",
+        "winRate": 0.25,
+        "pickTotal": 12
+      },
+      {
+        "name": "ID27411",
+        "winRate": 0.2667,
+        "pickTotal": 15
+      },
+      {
+        "name": "索尼娅(Wind)",
+        "winRate": 0.2727,
+        "pickTotal": 33
+      },
+      {
+        "name": "伏黑惠(Fire)",
+        "winRate": 0.2917,
+        "pickTotal": 24
+      },
+      {
+        "name": "雷奥(Wind)",
+        "winRate": 0.3077,
+        "pickTotal": 13
+      }
+    ]
+  },
+  "34712": {
+    "name": "莱戈拉斯(Fire)",
+    "good_partners": [
+      {
+        "name": "美猴王(Fire)",
+        "winRate": 0.8889,
+        "pickTotal": 9
+      },
+      {
+        "name": "晴明(Light)",
+        "winRate": 0.7,
+        "pickTotal": 20
+      },
+      {
+        "name": "五条悟(Light)",
+        "winRate": 0.6842,
+        "pickTotal": 19
+      },
+      {
+        "name": "雷奥(Wind)",
+        "winRate": 0.6667,
+        "pickTotal": 18
+      },
+      {
+        "name": "六耳猕猴(Dark)",
+        "winRate": 0.6364,
+        "pickTotal": 22
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "艾拉(Light)",
+        "winRate": 0.125,
+        "pickTotal": 8
+      },
+      {
+        "name": "嘴平伊之助(Water)",
+        "winRate": 0.2222,
+        "pickTotal": 9
+      },
+      {
+        "name": "奈芙蒂斯(Dark)",
+        "winRate": 0.25,
+        "pickTotal": 12
+      },
+      {
+        "name": "赛克迈特(Fire)",
+        "winRate": 0.2619,
+        "pickTotal": 42
+      },
+      {
+        "name": "奥皮纳(Wind)",
+        "winRate": 0.28,
+        "pickTotal": 25
+      }
+    ]
+  },
+  "16812": {
+    "name": "美猴王(Fire)",
+    "good_partners": [
+      {
+        "name": "莱戈拉斯(Fire)",
+        "winRate": 0.8889,
+        "pickTotal": 9
+      },
+      {
+        "name": "玛莎(Fire)",
+        "winRate": 0.7857,
+        "pickTotal": 14
+      },
+      {
+        "name": "黛安娜(Wind)",
+        "winRate": 0.7727,
+        "pickTotal": 22
+      },
+      {
+        "name": "艾拉(Light)",
+        "winRate": 0.7692,
+        "pickTotal": 13
+      },
+      {
+        "name": "静(Water)",
+        "winRate": 0.7368,
+        "pickTotal": 19
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "巴耶克(Wind)",
+        "winRate": 0.1111,
+        "pickTotal": 9
+      },
+      {
+        "name": "灶门祢豆子(Fire)",
+        "winRate": 0.2,
+        "pickTotal": 15
+      },
+      {
+        "name": "费得海(Fire)",
+        "winRate": 0.2222,
+        "pickTotal": 9
+      },
+      {
+        "name": "娜娜(Water)",
+        "winRate": 0.2308,
+        "pickTotal": 13
+      },
+      {
+        "name": "莱拉(Wind)",
+        "winRate": 0.2432,
+        "pickTotal": 37
+      }
+    ]
+  },
+  "26813": {
+    "name": "安吉拉(Wind)",
+    "good_partners": [
+      {
+        "name": "ID24715",
+        "winRate": 0.7778,
+        "pickTotal": 9
+      },
+      {
+        "name": "罗拉(Light)",
+        "winRate": 0.75,
+        "pickTotal": 8
+      },
+      {
+        "name": "沉影(Dark)",
+        "winRate": 0.6923,
+        "pickTotal": 13
+      },
+      {
+        "name": "德瓦拉扎(Dark)",
+        "winRate": 0.65,
+        "pickTotal": 20
+      },
+      {
+        "name": "ID25412",
+        "winRate": 0.6364,
+        "pickTotal": 11
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "静(Water)",
+        "winRate": 0.1429,
+        "pickTotal": 14
+      },
+      {
+        "name": "艾拉(Light)",
+        "winRate": 0.2222,
+        "pickTotal": 9
+      },
+      {
+        "name": "六耳猕猴(Dark)",
+        "winRate": 0.3125,
+        "pickTotal": 16
+      },
+      {
+        "name": "拉米埃拉(Water)",
+        "winRate": 0.3333,
+        "pickTotal": 9
+      },
+      {
+        "name": "娜娜(Water)",
+        "winRate": 0.3333,
+        "pickTotal": 12
+      }
+    ]
+  },
+  "19215": {
+    "name": "贝拉穆斯(Dark)",
+    "good_partners": [
+      {
+        "name": "奥皮纳(Wind)",
+        "winRate": 0.8125,
+        "pickTotal": 16
+      },
+      {
+        "name": "加德斯(Dark)",
+        "winRate": 0.8,
+        "pickTotal": 10
+      },
+      {
+        "name": "萨加尔(Wind)",
+        "winRate": 0.7692,
+        "pickTotal": 13
+      },
+      {
+        "name": "ID27711",
+        "winRate": 0.75,
+        "pickTotal": 12
+      },
+      {
+        "name": "卡埃尔和拉诺亚(Fire)",
+        "winRate": 0.7,
+        "pickTotal": 10
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "杰尼舍克(Dark)",
+        "winRate": 0.25,
+        "pickTotal": 8
+      },
+      {
+        "name": "黛安娜(Wind)",
+        "winRate": 0.2727,
+        "pickTotal": 22
+      },
+      {
+        "name": "斯米切尔(Wind)",
+        "winRate": 0.2941,
+        "pickTotal": 17
+      },
+      {
+        "name": "ID28913",
+        "winRate": 0.3077,
+        "pickTotal": 13
+      },
+      {
+        "name": "我妻善逸(Dark)",
+        "winRate": 0.3077,
+        "pickTotal": 13
+      }
+    ]
+  },
+  "25614": {
+    "name": "艾拉(Light)",
+    "good_partners": [
+      {
+        "name": "佩特(Dark)",
+        "winRate": 0.875,
+        "pickTotal": 8
+      },
+      {
+        "name": "杰尼舍克(Dark)",
+        "winRate": 0.8571,
+        "pickTotal": 7
+      },
+      {
+        "name": "奥利弗(Wind)",
+        "winRate": 0.7917,
+        "pickTotal": 24
+      },
+      {
+        "name": "灶门祢豆子(Dark)",
+        "winRate": 0.7778,
+        "pickTotal": 9
+      },
+      {
+        "name": "美猴王(Fire)",
+        "winRate": 0.7692,
+        "pickTotal": 13
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "莱戈拉斯(Fire)",
+        "winRate": 0.125,
+        "pickTotal": 8
+      },
+      {
+        "name": "安吉拉(Wind)",
+        "winRate": 0.2222,
+        "pickTotal": 9
+      },
+      {
+        "name": "艳红(Light)",
+        "winRate": 0.25,
+        "pickTotal": 16
+      },
+      {
+        "name": "阿纳贝尔(Water)",
+        "winRate": 0.25,
+        "pickTotal": 12
+      },
+      {
+        "name": "别西卜(Dark)",
+        "winRate": 0.25,
+        "pickTotal": 8
+      }
+    ]
+  },
+  "22211": {
+    "name": "阿贝罗(Water)",
+    "good_partners": [
+      {
+        "name": "吉马(Fire)",
+        "winRate": 0.8571,
+        "pickTotal": 7
+      },
+      {
+        "name": "贾德(Wind)",
+        "winRate": 0.7895,
+        "pickTotal": 19
+      },
+      {
+        "name": "海伦娜(Fire)",
+        "winRate": 0.7778,
+        "pickTotal": 9
+      },
+      {
+        "name": "萨加尔(Wind)",
+        "winRate": 0.7778,
+        "pickTotal": 9
+      },
+      {
+        "name": "斯米切尔(Wind)",
+        "winRate": 0.75,
+        "pickTotal": 8
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "罗拉(Light)",
+        "winRate": 0.1818,
+        "pickTotal": 11
+      },
+      {
+        "name": "艳红(Light)",
+        "winRate": 0.25,
+        "pickTotal": 8
+      },
+      {
+        "name": "索尼娅(Wind)",
+        "winRate": 0.2667,
+        "pickTotal": 15
+      },
+      {
+        "name": "维阿杰特(Light)",
+        "winRate": 0.3333,
+        "pickTotal": 9
+      },
+      {
+        "name": "埃莉诺(Light)",
+        "winRate": 0.3333,
+        "pickTotal": 27
+      }
+    ]
+  },
+  "23712": {
+    "name": "积云(Fire)",
+    "good_partners": [
+      {
+        "name": "埃莉诺(Light)",
+        "winRate": 0.7778,
+        "pickTotal": 9
+      },
+      {
+        "name": "安伯(Water)",
+        "winRate": 0.7647,
+        "pickTotal": 17
+      },
+      {
+        "name": "夏洛特(Wind)",
+        "winRate": 0.75,
+        "pickTotal": 12
+      },
+      {
+        "name": "美猴王(Fire)",
+        "winRate": 0.7,
+        "pickTotal": 10
+      },
+      {
+        "name": "阿纳贝尔(Water)",
+        "winRate": 0.6774,
+        "pickTotal": 31
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "机器人-代号92(Wind)",
+        "winRate": 0.1765,
+        "pickTotal": 17
+      },
+      {
+        "name": "碧波(Water)",
+        "winRate": 0.2,
+        "pickTotal": 10
+      },
+      {
+        "name": "罗拉(Light)",
+        "winRate": 0.25,
+        "pickTotal": 20
+      },
+      {
+        "name": "韦拉斯卡(Dark)",
+        "winRate": 0.25,
+        "pickTotal": 12
+      },
+      {
+        "name": "吉瓦拉(Water)",
+        "winRate": 0.2727,
+        "pickTotal": 11
+      }
+    ]
+  },
+  "27612": {
+    "name": "卡珊德拉(Fire)",
+    "good_partners": [
+      {
+        "name": "机器人-代号65(Light)",
+        "winRate": 0.875,
+        "pickTotal": 8
+      },
+      {
+        "name": "拉米埃拉(Water)",
+        "winRate": 0.7778,
+        "pickTotal": 18
+      },
+      {
+        "name": "基德昂(Water)",
+        "winRate": 0.75,
+        "pickTotal": 8
+      },
+      {
+        "name": "庞多斯(Light)",
+        "winRate": 0.75,
+        "pickTotal": 8
+      },
+      {
+        "name": "娜娜(Water)",
+        "winRate": 0.6923,
+        "pickTotal": 26
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "费得海(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 7
+      },
+      {
+        "name": "摩尔(Water)",
+        "winRate": 0.2857,
+        "pickTotal": 14
+      },
+      {
+        "name": "嘴平伊之助(Fire)",
+        "winRate": 0.2857,
+        "pickTotal": 7
+      },
+      {
+        "name": "ID24513",
+        "winRate": 0.2941,
+        "pickTotal": 17
+      },
+      {
+        "name": "奥皮纳(Wind)",
+        "winRate": 0.3043,
+        "pickTotal": 23
+      }
+    ]
+  },
+  "20714": {
+    "name": "有雾(Light)",
+    "good_partners": [
+      {
+        "name": "安戈尼亚(Fire)",
+        "winRate": 0.8,
+        "pickTotal": 10
+      },
+      {
+        "name": "五条悟(Light)",
+        "winRate": 0.75,
+        "pickTotal": 32
+      },
+      {
+        "name": "阿贝罗(Water)",
+        "winRate": 0.7273,
+        "pickTotal": 11
+      },
+      {
+        "name": "埃莉诺(Light)",
+        "winRate": 0.7083,
+        "pickTotal": 24
+      },
+      {
+        "name": "艳红(Light)",
+        "winRate": 0.7045,
+        "pickTotal": 44
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "艾德娜(Wind)",
+        "winRate": 0.1111,
+        "pickTotal": 9
+      },
+      {
+        "name": "万克里夫(Dark)",
+        "winRate": 0.1429,
+        "pickTotal": 7
+      },
+      {
+        "name": "费得海(Fire)",
+        "winRate": 0.25,
+        "pickTotal": 8
+      },
+      {
+        "name": "ID21815",
+        "winRate": 0.2857,
+        "pickTotal": 7
+      },
+      {
+        "name": "阿拉贡(Water)",
+        "winRate": 0.3,
+        "pickTotal": 10
+      }
+    ]
+  },
+  "14712": {
+    "name": "费得海(Fire)",
+    "good_partners": [
+      {
+        "name": "五条悟(Light)",
+        "winRate": 0.8571,
+        "pickTotal": 7
+      },
+      {
+        "name": "六耳猕猴(Dark)",
+        "winRate": 0.8,
+        "pickTotal": 10
+      },
+      {
+        "name": "奥皮纳(Wind)",
+        "winRate": 0.75,
+        "pickTotal": 8
+      },
+      {
+        "name": "道格拉斯(Fire)",
+        "winRate": 0.75,
+        "pickTotal": 12
+      },
+      {
+        "name": "伽倪墨得斯(Wind)",
+        "winRate": 0.7143,
+        "pickTotal": 14
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "卡珊德拉(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 7
+      },
+      {
+        "name": "玛莎(Fire)",
+        "winRate": 0.2222,
+        "pickTotal": 9
+      },
+      {
+        "name": "美猴王(Fire)",
+        "winRate": 0.2222,
+        "pickTotal": 9
+      },
+      {
+        "name": "迈尔斯(Water)",
+        "winRate": 0.25,
+        "pickTotal": 8
+      },
+      {
+        "name": "有雾(Light)",
+        "winRate": 0.25,
+        "pickTotal": 8
+      }
+    ]
+  },
+  "18615": {
+    "name": "云师(Dark)",
+    "good_partners": [
+      {
+        "name": "拉米埃拉(Water)",
+        "winRate": 0.7667,
+        "pickTotal": 30
+      },
+      {
+        "name": "隐形鬼(Dark)",
+        "winRate": 0.7333,
+        "pickTotal": 15
+      },
+      {
+        "name": "摩尔(Water)",
+        "winRate": 0.7059,
+        "pickTotal": 17
+      },
+      {
+        "name": "克雷格(Light)",
+        "winRate": 0.6957,
+        "pickTotal": 23
+      },
+      {
+        "name": "妮娜·威廉姆斯(Light)",
+        "winRate": 0.6667,
+        "pickTotal": 36
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "ID32114",
+        "winRate": 0.1111,
+        "pickTotal": 9
+      },
+      {
+        "name": "西尔弗(Light)",
+        "winRate": 0.1429,
+        "pickTotal": 7
+      },
+      {
+        "name": "约瑟芬(Water)",
+        "winRate": 0.1538,
+        "pickTotal": 13
+      },
+      {
+        "name": "尚阳(Light)",
+        "winRate": 0.2308,
+        "pickTotal": 26
+      },
+      {
+        "name": "杰拉斯(Light)",
+        "winRate": 0.25,
+        "pickTotal": 12
+      }
+    ]
+  },
+  "33214": {
+    "name": "花郎(Light)",
+    "good_partners": [
+      {
+        "name": "道满(Dark)",
+        "winRate": 0.8571,
+        "pickTotal": 7
+      },
+      {
+        "name": "ID17014",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "艳红(Light)",
+        "winRate": 0.8125,
+        "pickTotal": 16
+      },
+      {
+        "name": "嘴平伊之助(Dark)",
+        "winRate": 0.7647,
+        "pickTotal": 17
+      },
+      {
+        "name": "钉崎野蔷薇(Light)",
+        "winRate": 0.7333,
+        "pickTotal": 15
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "艾德娜(Wind)",
+        "winRate": 0.125,
+        "pickTotal": 8
+      },
+      {
+        "name": "伊休鲁(Light)",
+        "winRate": 0.1429,
+        "pickTotal": 7
+      },
+      {
+        "name": "费得海(Fire)",
+        "winRate": 0.25,
+        "pickTotal": 8
+      },
+      {
+        "name": "乔(Water)",
+        "winRate": 0.3125,
+        "pickTotal": 48
+      },
+      {
+        "name": "詹德拉(Water)",
+        "winRate": 0.3333,
+        "pickTotal": 12
+      }
+    ]
+  },
+  "28915": {
+    "name": "甲秀(Dark)",
+    "good_partners": [
+      {
+        "name": "ID21213",
+        "winRate": 0.8889,
+        "pickTotal": 9
+      },
+      {
+        "name": "静(Water)",
+        "winRate": 0.8571,
+        "pickTotal": 7
+      },
+      {
+        "name": "ID17412",
+        "winRate": 0.8333,
+        "pickTotal": 18
+      },
+      {
+        "name": "莱玛(Light)",
+        "winRate": 0.8182,
+        "pickTotal": 11
+      },
+      {
+        "name": "安戈尼亚(Fire)",
+        "winRate": 0.7273,
+        "pickTotal": 11
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "塞阿拉(Wind)",
+        "winRate": 0.125,
+        "pickTotal": 8
+      },
+      {
+        "name": "拉库尼(Fire)",
+        "winRate": 0.2222,
+        "pickTotal": 9
+      },
+      {
+        "name": "厄吕西翁(Wind)",
+        "winRate": 0.25,
+        "pickTotal": 12
+      },
+      {
+        "name": "ID35011",
+        "winRate": 0.3333,
+        "pickTotal": 15
+      },
+      {
+        "name": "雨师(Water)",
+        "winRate": 0.3429,
+        "pickTotal": 35
+      }
+    ]
+  },
+  "25013": {
+    "name": "姬王(Wind)",
+    "good_partners": [
+      {
+        "name": "佩特(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 6
+      },
+      {
+        "name": "海伦娜(Fire)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "贝拉爵日(Fire)",
+        "winRate": 0.7778,
+        "pickTotal": 18
+      },
+      {
+        "name": "朱丽安(Light)",
+        "winRate": 0.75,
+        "pickTotal": 12
+      },
+      {
+        "name": "塞阿拉(Wind)",
+        "winRate": 0.6923,
+        "pickTotal": 13
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "道格拉斯(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 6
+      },
+      {
+        "name": "布拉格(Water)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "尼克斯(Dark)",
+        "winRate": 0.2222,
+        "pickTotal": 9
+      },
+      {
+        "name": "索尼娅(Wind)",
+        "winRate": 0.2222,
+        "pickTotal": 9
+      },
+      {
+        "name": "道满(Dark)",
+        "winRate": 0.2222,
+        "pickTotal": 9
+      }
+    ]
+  },
+  "30614": {
+    "name": "钉崎野蔷薇(Light)",
+    "good_partners": [
+      {
+        "name": "法尔赞亚(Water)",
+        "winRate": 1.0,
+        "pickTotal": 7
+      },
+      {
+        "name": "维罗妮卡(Light)",
+        "winRate": 0.8571,
+        "pickTotal": 7
+      },
+      {
+        "name": "莱卡(Fire)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "保罗·菲尼克斯(Wind)",
+        "winRate": 0.75,
+        "pickTotal": 8
+      },
+      {
+        "name": "吉瓦拉(Water)",
+        "winRate": 0.75,
+        "pickTotal": 8
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "阿贝罗(Water)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "保罗·菲尼克斯(Fire)",
+        "winRate": 0.25,
+        "pickTotal": 16
+      },
+      {
+        "name": "莱克多尔(Dark)",
+        "winRate": 0.3077,
+        "pickTotal": 26
+      },
+      {
+        "name": "费得海(Fire)",
+        "winRate": 0.3333,
+        "pickTotal": 6
+      },
+      {
+        "name": "莫尔泰拉(Light)",
+        "winRate": 0.3333,
+        "pickTotal": 6
+      }
+    ]
+  },
+  "13515": {
+    "name": "汉(Dark)",
+    "good_partners": [
+      {
+        "name": "伊莲(Water)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "朱丽安(Light)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "路西法(Light)",
+        "winRate": 0.7895,
+        "pickTotal": 19
+      },
+      {
+        "name": "维罗妮卡(Light)",
+        "winRate": 0.7778,
+        "pickTotal": 9
+      },
+      {
+        "name": "杰尼舍克(Dark)",
+        "winRate": 0.7692,
+        "pickTotal": 13
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "ID31814",
+        "winRate": 0.25,
+        "pickTotal": 16
+      },
+      {
+        "name": "泽拉图(Dark)",
+        "winRate": 0.2727,
+        "pickTotal": 11
+      },
+      {
+        "name": "尚阳(Light)",
+        "winRate": 0.2857,
+        "pickTotal": 7
+      },
+      {
+        "name": "耶格(Light)",
+        "winRate": 0.3,
+        "pickTotal": 20
+      },
+      {
+        "name": "缇娜(Wind)",
+        "winRate": 0.3333,
+        "pickTotal": 6
+      }
+    ]
+  },
+  "28911": {
+    "name": "正男(Water)",
+    "good_partners": [
+      {
+        "name": "静(Water)",
+        "winRate": 0.7857,
+        "pickTotal": 14
+      },
+      {
+        "name": "别西卜(Dark)",
+        "winRate": 0.7273,
+        "pickTotal": 11
+      },
+      {
+        "name": "ID35312",
+        "winRate": 0.7143,
+        "pickTotal": 14
+      },
+      {
+        "name": "玛莎(Fire)",
+        "winRate": 0.7,
+        "pickTotal": 10
+      },
+      {
+        "name": "艾拉(Light)",
+        "winRate": 0.6923,
+        "pickTotal": 26
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "安戈尼亚(Fire)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "拉库尼(Fire)",
+        "winRate": 0.2857,
+        "pickTotal": 7
+      },
+      {
+        "name": "西尔弗(Light)",
+        "winRate": 0.2857,
+        "pickTotal": 14
+      },
+      {
+        "name": "五条悟(Water)",
+        "winRate": 0.3,
+        "pickTotal": 10
+      },
+      {
+        "name": "奥皮纳(Wind)",
+        "winRate": 0.3,
+        "pickTotal": 10
+      }
+    ]
+  },
+  "24512": {
+    "name": "道格拉斯(Fire)",
+    "good_partners": [
+      {
+        "name": "保罗·菲尼克斯(Wind)",
+        "winRate": 1.0,
+        "pickTotal": 6
+      },
+      {
+        "name": "特里克斯(Fire)",
+        "winRate": 0.8571,
+        "pickTotal": 7
+      },
+      {
+        "name": "德瓦拉扎(Dark)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "莱克多尔(Dark)",
+        "winRate": 0.8235,
+        "pickTotal": 17
+      },
+      {
+        "name": "费得海(Fire)",
+        "winRate": 0.75,
+        "pickTotal": 12
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "姬王(Wind)",
+        "winRate": 0.0,
+        "pickTotal": 6
+      },
+      {
+        "name": "蚩尤(Fire)",
+        "winRate": 0.1429,
+        "pickTotal": 7
+      },
+      {
+        "name": "埃鲁迪亚(Light)",
+        "winRate": 0.2308,
+        "pickTotal": 13
+      },
+      {
+        "name": "莱拉(Wind)",
+        "winRate": 0.2727,
+        "pickTotal": 22
+      },
+      {
+        "name": "灶门祢豆子(Fire)",
+        "winRate": 0.3,
+        "pickTotal": 10
+      }
+    ]
+  },
+  "31912": {
+    "name": "灶门祢豆子(Fire)",
+    "good_partners": [
+      {
+        "name": "蚩尤(Fire)",
+        "winRate": 0.8571,
+        "pickTotal": 7
+      },
+      {
+        "name": "别西卜(Dark)",
+        "winRate": 0.8571,
+        "pickTotal": 7
+      },
+      {
+        "name": "伏黑惠(Dark)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "黛安娜(Wind)",
+        "winRate": 0.7143,
+        "pickTotal": 7
+      },
+      {
+        "name": "克雷格(Light)",
+        "winRate": 0.7143,
+        "pickTotal": 21
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "伊莲(Water)",
+        "winRate": 0.2,
+        "pickTotal": 10
+      },
+      {
+        "name": "美猴王(Fire)",
+        "winRate": 0.2,
+        "pickTotal": 15
+      },
+      {
+        "name": "万克里夫(Dark)",
+        "winRate": 0.2857,
+        "pickTotal": 7
+      },
+      {
+        "name": "艾拉(Light)",
+        "winRate": 0.2857,
+        "pickTotal": 7
+      },
+      {
+        "name": "道格拉斯(Fire)",
+        "winRate": 0.3,
+        "pickTotal": 10
+      }
+    ]
+  },
+  "21514": {
+    "name": "埃莉诺(Light)",
+    "good_partners": [
+      {
+        "name": "积云(Fire)",
+        "winRate": 0.7778,
+        "pickTotal": 9
+      },
+      {
+        "name": "孙行者(Wind)",
+        "winRate": 0.75,
+        "pickTotal": 24
+      },
+      {
+        "name": "我妻善逸(Dark)",
+        "winRate": 0.7381,
+        "pickTotal": 42
+      },
+      {
+        "name": "有雾(Light)",
+        "winRate": 0.7083,
+        "pickTotal": 24
+      },
+      {
+        "name": "齐天大圣(Water)",
+        "winRate": 0.7,
+        "pickTotal": 40
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "奥克阿诺斯(Fire)",
+        "winRate": 0.1875,
+        "pickTotal": 16
+      },
+      {
+        "name": "米纳托(Water)",
+        "winRate": 0.2222,
+        "pickTotal": 9
+      },
+      {
+        "name": "月英(Dark)",
+        "winRate": 0.2308,
+        "pickTotal": 13
+      },
+      {
+        "name": "莱戈拉斯(Fire)",
+        "winRate": 0.2857,
+        "pickTotal": 7
+      },
+      {
+        "name": "索尼娅(Wind)",
+        "winRate": 0.32,
+        "pickTotal": 25
+      }
+    ]
+  },
+  "20614": {
+    "name": "维阿杰特(Light)",
+    "good_partners": [
+      {
+        "name": "万克里夫(Dark)",
+        "winRate": 0.8571,
+        "pickTotal": 7
+      },
+      {
+        "name": "ID23715",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "ID30313",
+        "winRate": 0.75,
+        "pickTotal": 12
+      },
+      {
+        "name": "乔(Water)",
+        "winRate": 0.75,
+        "pickTotal": 20
+      },
+      {
+        "name": "泽拉图(Dark)",
+        "winRate": 0.7143,
+        "pickTotal": 7
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "ID28314",
+        "winRate": 0.0,
+        "pickTotal": 8
+      },
+      {
+        "name": "ID23515",
+        "winRate": 0.1538,
+        "pickTotal": 13
+      },
+      {
+        "name": "摩尔(Water)",
+        "winRate": 0.2308,
+        "pickTotal": 13
+      },
+      {
+        "name": "尚阳(Light)",
+        "winRate": 0.2308,
+        "pickTotal": 13
+      },
+      {
+        "name": "艾拉(Light)",
+        "winRate": 0.2857,
+        "pickTotal": 7
+      }
+    ]
+  },
+  "30515": {
+    "name": "伏黑惠(Dark)",
+    "good_partners": [
+      {
+        "name": "灶门祢豆子(Fire)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "ID14415",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "吉娜(Dark)",
+        "winRate": 0.675,
+        "pickTotal": 40
+      },
+      {
+        "name": "索尼娅(Wind)",
+        "winRate": 0.6667,
+        "pickTotal": 15
+      },
+      {
+        "name": "妮娜·威廉姆斯(Light)",
+        "winRate": 0.6667,
+        "pickTotal": 12
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "ID23713",
+        "winRate": 0.0,
+        "pickTotal": 7
+      },
+      {
+        "name": "ID26915",
+        "winRate": 0.1818,
+        "pickTotal": 11
+      },
+      {
+        "name": "ID10635",
+        "winRate": 0.2857,
+        "pickTotal": 7
+      },
+      {
+        "name": "月英(Dark)",
+        "winRate": 0.2857,
+        "pickTotal": 21
+      },
+      {
+        "name": "汉(Dark)",
+        "winRate": 0.3333,
+        "pickTotal": 24
+      }
+    ]
+  },
+  "18315": {
+    "name": "月英(Dark)",
+    "good_partners": [
+      {
+        "name": "ID11032",
+        "winRate": 0.8571,
+        "pickTotal": 7
+      },
+      {
+        "name": "ID14614",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "有雾(Light)",
+        "winRate": 0.6923,
+        "pickTotal": 13
+      },
+      {
+        "name": "ID24514",
+        "winRate": 0.6923,
+        "pickTotal": 13
+      },
+      {
+        "name": "尚阳(Light)",
+        "winRate": 0.6667,
+        "pickTotal": 6
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "伊莲(Water)",
+        "winRate": 0.1429,
+        "pickTotal": 7
+      },
+      {
+        "name": "晴明(Light)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "维瓦切尔(Dark)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "埃莉诺(Light)",
+        "winRate": 0.2308,
+        "pickTotal": 13
+      },
+      {
+        "name": "伏黑惠(Dark)",
+        "winRate": 0.2857,
+        "pickTotal": 21
+      }
+    ]
+  },
+  "23114": {
+    "name": "路西法(Light)",
+    "good_partners": [
+      {
+        "name": "汉(Dark)",
+        "winRate": 0.7895,
+        "pickTotal": 19
+      },
+      {
+        "name": "ID16115",
+        "winRate": 0.7778,
+        "pickTotal": 9
+      },
+      {
+        "name": "吉娜(Dark)",
+        "winRate": 0.7778,
+        "pickTotal": 9
+      },
+      {
+        "name": "马克西米利安(Dark)",
+        "winRate": 0.75,
+        "pickTotal": 12
+      },
+      {
+        "name": "卡洛斯(Fire)",
+        "winRate": 0.75,
+        "pickTotal": 20
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "ID26915",
+        "winRate": 0.125,
+        "pickTotal": 8
+      },
+      {
+        "name": "约瑟芬(Water)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "卡珊德拉(Dark)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "ID27411",
+        "winRate": 0.2857,
+        "pickTotal": 7
+      },
+      {
+        "name": "ID10514",
+        "winRate": 0.3333,
+        "pickTotal": 15
+      }
+    ]
+  },
+  "21012": {
+    "name": "拉库尼(Fire)",
+    "good_partners": [
+      {
+        "name": "莱玛(Light)",
+        "winRate": 0.8,
+        "pickTotal": 15
+      },
+      {
+        "name": "艾拉(Light)",
+        "winRate": 0.75,
+        "pickTotal": 8
+      },
+      {
+        "name": "巴耶克(Fire)",
+        "winRate": 0.75,
+        "pickTotal": 8
+      },
+      {
+        "name": "别西卜(Dark)",
+        "winRate": 0.75,
+        "pickTotal": 8
+      },
+      {
+        "name": "泰莎丽恩(Fire)",
+        "winRate": 0.7273,
+        "pickTotal": 11
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "甲秀(Dark)",
+        "winRate": 0.2222,
+        "pickTotal": 9
+      },
+      {
+        "name": "斯米切尔(Wind)",
+        "winRate": 0.2222,
+        "pickTotal": 9
+      },
+      {
+        "name": "五条悟(Light)",
+        "winRate": 0.2308,
+        "pickTotal": 13
+      },
+      {
+        "name": "ID21213",
+        "winRate": 0.25,
+        "pickTotal": 8
+      },
+      {
+        "name": "安吉拉(Wind)",
+        "winRate": 0.2857,
+        "pickTotal": 7
+      }
+    ]
+  },
+  "25211": {
+    "name": "娜娜(Water)",
+    "good_partners": [
+      {
+        "name": "奥利弗(Wind)",
+        "winRate": 1.0,
+        "pickTotal": 7
+      },
+      {
+        "name": "莱玛(Light)",
+        "winRate": 0.9,
+        "pickTotal": 10
+      },
+      {
+        "name": "ID28913",
+        "winRate": 0.8182,
+        "pickTotal": 11
+      },
+      {
+        "name": "克里斯蒂娜(Wind)",
+        "winRate": 0.7647,
+        "pickTotal": 17
+      },
+      {
+        "name": "阿拉贡(Water)",
+        "winRate": 0.75,
+        "pickTotal": 8
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "美猴王(Fire)",
+        "winRate": 0.2308,
+        "pickTotal": 13
+      },
+      {
+        "name": "德瓦拉扎(Dark)",
+        "winRate": 0.2857,
+        "pickTotal": 7
+      },
+      {
+        "name": "钉崎野蔷薇(Wind)",
+        "winRate": 0.2917,
+        "pickTotal": 24
+      },
+      {
+        "name": "厄吕西翁(Wind)",
+        "winRate": 0.3077,
+        "pickTotal": 26
+      },
+      {
+        "name": "佩特(Dark)",
+        "winRate": 0.3077,
+        "pickTotal": 13
+      }
+    ]
+  },
+  "29112": {
+    "name": "卡埃尔和拉诺亚(Fire)",
+    "good_partners": [
+      {
+        "name": "道格拉斯(Fire)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "别西卜(Dark)",
+        "winRate": 0.7692,
+        "pickTotal": 13
+      },
+      {
+        "name": "贝拉穆斯(Dark)",
+        "winRate": 0.7,
+        "pickTotal": 10
+      },
+      {
+        "name": "沙克拉(Wind)",
+        "winRate": 0.6667,
+        "pickTotal": 6
+      },
+      {
+        "name": "黛安娜(Wind)",
+        "winRate": 0.6667,
+        "pickTotal": 6
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "莱戈拉斯(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "斯米切尔(Wind)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "奥克阿诺斯(Fire)",
+        "winRate": 0.2308,
+        "pickTotal": 13
+      },
+      {
+        "name": "雷奥(Wind)",
+        "winRate": 0.25,
+        "pickTotal": 12
+      },
+      {
+        "name": "贝拉爵日(Fire)",
+        "winRate": 0.2857,
+        "pickTotal": 14
+      }
+    ]
+  },
+  "28315": {
+    "name": "德瓦拉扎(Dark)",
+    "good_partners": [
+      {
+        "name": "万克里夫(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 6
+      },
+      {
+        "name": "黛安娜(Wind)",
+        "winRate": 0.8571,
+        "pickTotal": 7
+      },
+      {
+        "name": "道格拉斯(Fire)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "特里克斯(Fire)",
+        "winRate": 0.8,
+        "pickTotal": 10
+      },
+      {
+        "name": "ID32314",
+        "winRate": 0.7778,
+        "pickTotal": 9
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "ID10635",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "娜娜(Water)",
+        "winRate": 0.2857,
+        "pickTotal": 7
+      },
+      {
+        "name": "美猴王(Fire)",
+        "winRate": 0.3333,
+        "pickTotal": 6
+      },
+      {
+        "name": "伊莲(Water)",
+        "winRate": 0.3333,
+        "pickTotal": 6
+      },
+      {
+        "name": "ID33115",
+        "winRate": 0.3333,
+        "pickTotal": 12
+      }
+    ]
+  },
+  "25414": {
+    "name": "机器人-代号65(Light)",
+    "good_partners": [
+      {
+        "name": "ID34713",
+        "winRate": 1.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "卡珊德拉(Fire)",
+        "winRate": 0.875,
+        "pickTotal": 8
+      },
+      {
+        "name": "莱拉(Wind)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "ID14415",
+        "winRate": 0.7273,
+        "pickTotal": 11
+      },
+      {
+        "name": "特里同(Wind)",
+        "winRate": 0.7143,
+        "pickTotal": 7
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "ID13413",
+        "winRate": 0.3333,
+        "pickTotal": 6
+      },
+      {
+        "name": "贝拉爵日(Fire)",
+        "winRate": 0.3333,
+        "pickTotal": 6
+      },
+      {
+        "name": "江海(Water)",
+        "winRate": 0.3617,
+        "pickTotal": 47
+      },
+      {
+        "name": "约瑟芬(Water)",
+        "winRate": 0.375,
+        "pickTotal": 8
+      },
+      {
+        "name": "吉娜(Dark)",
+        "winRate": 0.4,
+        "pickTotal": 5
+      }
+    ]
+  },
+  "23512": {
+    "name": "玛莎(Fire)",
+    "good_partners": [
+      {
+        "name": "埃莉诺(Light)",
+        "winRate": 1.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "嘴平伊之助(Water)",
+        "winRate": 0.8571,
+        "pickTotal": 7
+      },
+      {
+        "name": "我妻善逸(Dark)",
+        "winRate": 0.8125,
+        "pickTotal": 16
+      },
+      {
+        "name": "美猴王(Fire)",
+        "winRate": 0.7857,
+        "pickTotal": 14
+      },
+      {
+        "name": "韦拉斯卡(Dark)",
+        "winRate": 0.7778,
+        "pickTotal": 9
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "碧波(Water)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "静(Water)",
+        "winRate": 0.1818,
+        "pickTotal": 11
+      },
+      {
+        "name": "奈芙蒂斯(Dark)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "ID32213",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "费得海(Fire)",
+        "winRate": 0.2222,
+        "pickTotal": 9
+      }
+    ]
+  },
+  "19713": {
+    "name": "特里同(Wind)",
+    "good_partners": [
+      {
+        "name": "詹德拉(Water)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "妮娜·威廉姆斯(Light)",
+        "winRate": 0.7143,
+        "pickTotal": 7
+      },
+      {
+        "name": "机器人-代号65(Light)",
+        "winRate": 0.7143,
+        "pickTotal": 7
+      },
+      {
+        "name": "蚩尤(Fire)",
+        "winRate": 0.7,
+        "pickTotal": 30
+      },
+      {
+        "name": "尼克斯(Dark)",
+        "winRate": 0.6667,
+        "pickTotal": 9
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "齐天大圣(Water)",
+        "winRate": 0.2667,
+        "pickTotal": 15
+      },
+      {
+        "name": "索尼娅(Wind)",
+        "winRate": 0.2857,
+        "pickTotal": 7
+      },
+      {
+        "name": "云师(Dark)",
+        "winRate": 0.3,
+        "pickTotal": 10
+      },
+      {
+        "name": "西尔弗(Light)",
+        "winRate": 0.3077,
+        "pickTotal": 13
+      },
+      {
+        "name": "维阿杰特(Light)",
+        "winRate": 0.3077,
+        "pickTotal": 26
+      }
+    ]
+  },
+  "18612": {
+    "name": "蚩尤(Fire)",
+    "good_partners": [
+      {
+        "name": "普萨玛忒(Water)",
+        "winRate": 0.9167,
+        "pickTotal": 12
+      },
+      {
+        "name": "灶门祢豆子(Fire)",
+        "winRate": 0.8571,
+        "pickTotal": 7
+      },
+      {
+        "name": "阿德里亚纳(Water)",
+        "winRate": 0.8571,
+        "pickTotal": 7
+      },
+      {
+        "name": "克里斯蒂娜(Wind)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "云师(Dark)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "道格拉斯(Fire)",
+        "winRate": 0.1429,
+        "pickTotal": 7
+      },
+      {
+        "name": "ID32315",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "正男(Water)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "维罗妮卡(Light)",
+        "winRate": 0.25,
+        "pickTotal": 8
+      },
+      {
+        "name": "索尼娅(Wind)",
+        "winRate": 0.2857,
+        "pickTotal": 14
+      }
+    ]
+  },
+  "28311": {
+    "name": "法尔赞亚(Water)",
+    "good_partners": [
+      {
+        "name": "钉崎野蔷薇(Light)",
+        "winRate": 1.0,
+        "pickTotal": 7
+      },
+      {
+        "name": "ID24715",
+        "winRate": 0.8889,
+        "pickTotal": 9
+      },
+      {
+        "name": "灶门祢豆子(Dark)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "五条悟(Light)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "卡珊德拉(Fire)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "雨师(Water)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "拉玛尔和朱迪亚(Water)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "艾沃尔(Dark)",
+        "winRate": 0.25,
+        "pickTotal": 8
+      },
+      {
+        "name": "艾德娜(Wind)",
+        "winRate": 0.2727,
+        "pickTotal": 11
+      },
+      {
+        "name": "韦拉斯卡(Dark)",
+        "winRate": 0.3,
+        "pickTotal": 10
+      }
+    ]
+  },
+  "34611": {
+    "name": "阿拉贡(Water)",
+    "good_partners": [
+      {
+        "name": "卡珊德拉(Fire)",
+        "winRate": 1.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "五条悟(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "静(Water)",
+        "winRate": 0.8667,
+        "pickTotal": 15
+      },
+      {
+        "name": "娜瑞莎(Light)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "叶奈法(Fire)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "达佛涅斯(Fire)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "卡洛斯(Fire)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "沙克拉(Wind)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "艾沃尔(Dark)",
+        "winRate": 0.2857,
+        "pickTotal": 7
+      },
+      {
+        "name": "伊休鲁(Light)",
+        "winRate": 0.2857,
+        "pickTotal": 7
+      }
+    ]
+  },
+  "27615": {
+    "name": "卡珊德拉(Dark)",
+    "good_partners": [
+      {
+        "name": "科瓦尔西(Light)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "ID21314",
+        "winRate": 0.7273,
+        "pickTotal": 11
+      },
+      {
+        "name": "ID27414",
+        "winRate": 0.7097,
+        "pickTotal": 31
+      },
+      {
+        "name": "庞多斯(Light)",
+        "winRate": 0.7083,
+        "pickTotal": 24
+      },
+      {
+        "name": "米尔和格拉西亚(Light)",
+        "winRate": 0.7,
+        "pickTotal": 10
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "ID11615",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "路西法(Light)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "阿德里亚纳(Water)",
+        "winRate": 0.2308,
+        "pickTotal": 13
+      },
+      {
+        "name": "莱卡(Fire)",
+        "winRate": 0.25,
+        "pickTotal": 8
+      },
+      {
+        "name": "ID24513",
+        "winRate": 0.25,
+        "pickTotal": 8
+      }
+    ]
+  },
+  "26114": {
+    "name": "维罗妮卡(Light)",
+    "good_partners": [
+      {
+        "name": "钉崎野蔷薇(Light)",
+        "winRate": 0.8571,
+        "pickTotal": 7
+      },
+      {
+        "name": "娜瑞莎(Light)",
+        "winRate": 0.8571,
+        "pickTotal": 7
+      },
+      {
+        "name": "泰莎丽恩(Fire)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "黛安娜(Wind)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "汉(Dark)",
+        "winRate": 0.7778,
+        "pickTotal": 9
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "静(Water)",
+        "winRate": 0.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "克雷格(Light)",
+        "winRate": 0.1765,
+        "pickTotal": 17
+      },
+      {
+        "name": "凡妮莎(Fire)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "缇娜(Wind)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "蚩尤(Fire)",
+        "winRate": 0.25,
+        "pickTotal": 8
+      }
+    ]
+  },
+  "21112": {
+    "name": "达佛涅斯(Fire)",
+    "good_partners": [
+      {
+        "name": "黛安娜(Wind)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "摩尔(Water)",
+        "winRate": 0.75,
+        "pickTotal": 8
+      },
+      {
+        "name": "尚阳(Light)",
+        "winRate": 0.7273,
+        "pickTotal": 11
+      },
+      {
+        "name": "费得海(Fire)",
+        "winRate": 0.7,
+        "pickTotal": 10
+      },
+      {
+        "name": "朱诺(Fire)",
+        "winRate": 0.625,
+        "pickTotal": 8
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "碧波(Water)",
+        "winRate": 0.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "阿拉贡(Water)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "尼克斯(Dark)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "拉库尼(Fire)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "拉玛尔和朱迪亚(Water)",
+        "winRate": 0.2222,
+        "pickTotal": 9
+      }
+    ]
+  },
+  "14714": {
+    "name": "朱丽安(Light)",
+    "good_partners": [
+      {
+        "name": "基德昂(Water)",
+        "winRate": 1.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "特里克斯(Fire)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "莱卡(Fire)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "汉(Dark)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "泰莎丽恩(Fire)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "奥克阿诺斯(Fire)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "静(Water)",
+        "winRate": 0.2,
+        "pickTotal": 10
+      },
+      {
+        "name": "孙行者(Wind)",
+        "winRate": 0.25,
+        "pickTotal": 12
+      },
+      {
+        "name": "五条悟(Light)",
+        "winRate": 0.2667,
+        "pickTotal": 15
+      },
+      {
+        "name": "ID32314",
+        "winRate": 0.2857,
+        "pickTotal": 7
+      }
+    ]
+  },
+  "21111": {
+    "name": "普萨玛忒(Water)",
+    "good_partners": [
+      {
+        "name": "蚩尤(Fire)",
+        "winRate": 0.9167,
+        "pickTotal": 12
+      },
+      {
+        "name": "我妻善逸(Dark)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "别西卜(Dark)",
+        "winRate": 0.8,
+        "pickTotal": 20
+      },
+      {
+        "name": "凡妮莎(Fire)",
+        "winRate": 0.6667,
+        "pickTotal": 9
+      },
+      {
+        "name": "ID21515",
+        "winRate": 0.6667,
+        "pickTotal": 6
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "奥克阿诺斯(Fire)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "克拉卡(Dark)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "奥利弗(Wind)",
+        "winRate": 0.2857,
+        "pickTotal": 7
+      },
+      {
+        "name": "云师(Dark)",
+        "winRate": 0.3889,
+        "pickTotal": 18
+      },
+      {
+        "name": "维罗妮卡(Light)",
+        "winRate": 0.4,
+        "pickTotal": 5
+      }
+    ]
+  },
+  "24713": {
+    "name": "萨加尔(Wind)",
+    "good_partners": [
+      {
+        "name": "ID31814",
+        "winRate": 1.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "灶门祢豆子(Dark)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "特里克斯(Fire)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "阿贝罗(Water)",
+        "winRate": 0.7778,
+        "pickTotal": 9
+      },
+      {
+        "name": "贝拉穆斯(Dark)",
+        "winRate": 0.7692,
+        "pickTotal": 13
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "静(Water)",
+        "winRate": 0.1429,
+        "pickTotal": 7
+      },
+      {
+        "name": "奥皮纳(Wind)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "晴明(Light)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "孙行者(Wind)",
+        "winRate": 0.25,
+        "pickTotal": 8
+      },
+      {
+        "name": "黛安娜(Wind)",
+        "winRate": 0.2727,
+        "pickTotal": 11
+      }
+    ]
+  },
+  "22215": {
+    "name": "佩特(Dark)",
+    "good_partners": [
+      {
+        "name": "姬王(Wind)",
+        "winRate": 1.0,
+        "pickTotal": 6
+      },
+      {
+        "name": "艾拉(Light)",
+        "winRate": 0.875,
+        "pickTotal": 8
+      },
+      {
+        "name": "卡珊德拉(Fire)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "嘴平伊之助(Dark)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "德瓦拉扎(Dark)",
+        "winRate": 0.75,
+        "pickTotal": 8
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "甘道夫(Water)",
+        "winRate": 0.125,
+        "pickTotal": 8
+      },
+      {
+        "name": "布林沃克(Water)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "摩尔(Water)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "五条悟(Water)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "别西卜(Dark)",
+        "winRate": 0.2222,
+        "pickTotal": 9
+      }
+    ]
+  },
+  "34212": {
+    "name": "安戈尼亚(Fire)",
+    "good_partners": [
+      {
+        "name": "ID17014",
+        "winRate": 1.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "吉马(Fire)",
+        "winRate": 1.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "有雾(Light)",
+        "winRate": 0.8,
+        "pickTotal": 10
+      },
+      {
+        "name": "克里斯蒂娜(Wind)",
+        "winRate": 0.75,
+        "pickTotal": 12
+      },
+      {
+        "name": "卡纳尔(Fire)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "加德斯(Dark)",
+        "winRate": 0.0,
+        "pickTotal": 7
+      },
+      {
+        "name": "奥皮纳(Wind)",
+        "winRate": 0.1111,
+        "pickTotal": 9
+      },
+      {
+        "name": "正男(Water)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "泰莎丽恩(Fire)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "ID22614",
+        "winRate": 0.2,
+        "pickTotal": 5
+      }
+    ]
+  },
+  "28312": {
+    "name": "宾丹(Fire)",
+    "good_partners": [
+      {
+        "name": "万克里夫(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "ID29214",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "云师(Dark)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "ID25415",
+        "winRate": 0.7778,
+        "pickTotal": 9
+      },
+      {
+        "name": "尚阳(Light)",
+        "winRate": 0.7778,
+        "pickTotal": 9
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "道格拉斯(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "六耳猕猴(Dark)",
+        "winRate": 0.1429,
+        "pickTotal": 7
+      },
+      {
+        "name": "莱利(Wind)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "钉崎野蔷薇(Wind)",
+        "winRate": 0.2857,
+        "pickTotal": 7
+      },
+      {
+        "name": "别西卜(Dark)",
+        "winRate": 0.3333,
+        "pickTotal": 6
+      }
+    ]
+  },
+  "32311": {
+    "name": "基德昂(Water)",
+    "good_partners": [
+      {
+        "name": "ID28913",
+        "winRate": 1.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "朱丽安(Light)",
+        "winRate": 1.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "奥利弗(Wind)",
+        "winRate": 0.8889,
+        "pickTotal": 9
+      },
+      {
+        "name": "迈尔斯(Water)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "法尔赞亚(Water)",
+        "winRate": 0.8235,
+        "pickTotal": 17
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "伊休鲁(Light)",
+        "winRate": 0.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "韦拉斯卡(Dark)",
+        "winRate": 0.1429,
+        "pickTotal": 7
+      },
+      {
+        "name": "莱玛(Light)",
+        "winRate": 0.1429,
+        "pickTotal": 7
+      },
+      {
+        "name": "尚阳(Light)",
+        "winRate": 0.2,
+        "pickTotal": 10
+      },
+      {
+        "name": "费得海(Fire)",
+        "winRate": 0.25,
+        "pickTotal": 4
+      }
+    ]
+  },
+  "14615": {
+    "name": "泽拉图(Dark)",
+    "good_partners": [
+      {
+        "name": "娜瑞莎(Light)",
+        "winRate": 1.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "罗拉(Light)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "ID28615",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "艾拉(Light)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      },
+      {
+        "name": "韦拉斯卡(Dark)",
+        "winRate": 0.7143,
+        "pickTotal": 7
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "甲秀(Dark)",
+        "winRate": 0.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "贝拉爵日(Fire)",
+        "winRate": 0.1429,
+        "pickTotal": 7
+      },
+      {
+        "name": "静(Water)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "莱克多尔(Dark)",
+        "winRate": 0.2,
+        "pickTotal": 15
+      },
+      {
+        "name": "阿拉贡(Dark)",
+        "winRate": 0.2273,
+        "pickTotal": 22
+      }
+    ]
+  },
+  "25911": {
+    "name": "米纳托(Water)",
+    "good_partners": [
+      {
+        "name": "有雾(Light)",
+        "winRate": 1.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "我妻善逸(Dark)",
+        "winRate": 0.8571,
+        "pickTotal": 14
+      },
+      {
+        "name": "艾德娜(Wind)",
+        "winRate": 0.8,
+        "pickTotal": 10
+      },
+      {
+        "name": "维阿杰特(Light)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "ID10635",
+        "winRate": 0.75,
+        "pickTotal": 4
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "巴耶克(Wind)",
+        "winRate": 0.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "伊莲(Water)",
+        "winRate": 0.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "莱利(Wind)",
+        "winRate": 0.1818,
+        "pickTotal": 11
+      },
+      {
+        "name": "埃莉诺(Light)",
+        "winRate": 0.2222,
+        "pickTotal": 9
+      },
+      {
+        "name": "尚阳(Light)",
+        "winRate": 0.25,
+        "pickTotal": 12
+      }
+    ]
+  },
+  "27714": {
+    "name": "艾沃尔(Light)",
+    "good_partners": [
+      {
+        "name": "静(Water)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "奥克阿诺斯(Fire)",
+        "winRate": 0.8,
+        "pickTotal": 10
+      },
+      {
+        "name": "贝拉穆斯(Dark)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "嘴平伊之助(Fire)",
+        "winRate": 0.8,
+        "pickTotal": 10
+      },
+      {
+        "name": "晴明(Light)",
+        "winRate": 0.7778,
+        "pickTotal": 9
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "沉影(Dark)",
+        "winRate": 0.25,
+        "pickTotal": 4
+      },
+      {
+        "name": "玛莎(Fire)",
+        "winRate": 0.25,
+        "pickTotal": 4
+      },
+      {
+        "name": "ID26915",
+        "winRate": 0.25,
+        "pickTotal": 4
+      },
+      {
+        "name": "孙行者(Wind)",
+        "winRate": 0.2727,
+        "pickTotal": 11
+      },
+      {
+        "name": "尼克斯(Dark)",
+        "winRate": 0.2857,
+        "pickTotal": 7
+      }
+    ]
+  },
+  "14514": {
+    "name": "埃鲁迪亚(Light)",
+    "good_partners": [
+      {
+        "name": "米尔和格拉西亚(Light)",
+        "winRate": 1.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "庞多斯(Light)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "ID34713",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "朱诺(Fire)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      },
+      {
+        "name": "ID17914",
+        "winRate": 0.75,
+        "pickTotal": 4
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "道格拉斯(Fire)",
+        "winRate": 0.2308,
+        "pickTotal": 13
+      },
+      {
+        "name": "嘴平伊之助(Fire)",
+        "winRate": 0.25,
+        "pickTotal": 4
+      },
+      {
+        "name": "马克西米利安(Dark)",
+        "winRate": 0.3125,
+        "pickTotal": 16
+      },
+      {
+        "name": "江海(Water)",
+        "winRate": 0.3151,
+        "pickTotal": 73
+      },
+      {
+        "name": "云师(Dark)",
+        "winRate": 0.3333,
+        "pickTotal": 6
+      }
+    ]
+  },
+  "27213": {
+    "name": "斯米切尔(Wind)",
+    "good_partners": [
+      {
+        "name": "艾沃尔(Dark)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "莱戈拉斯(Light)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "ID20511",
+        "winRate": 0.75,
+        "pickTotal": 4
+      },
+      {
+        "name": "阿德里亚纳(Water)",
+        "winRate": 0.75,
+        "pickTotal": 8
+      },
+      {
+        "name": "阿贝罗(Water)",
+        "winRate": 0.75,
+        "pickTotal": 8
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "摩尔(Water)",
+        "winRate": 0.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "六耳猕猴(Dark)",
+        "winRate": 0.1429,
+        "pickTotal": 7
+      },
+      {
+        "name": "伊休鲁(Light)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "花郎(Light)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "卡埃尔和拉诺亚(Fire)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      }
+    ]
+  },
+  "24712": {
+    "name": "卡纳尔(Fire)",
+    "good_partners": [
+      {
+        "name": "风间仁(Fire)",
+        "winRate": 1.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "静(Water)",
+        "winRate": 0.8571,
+        "pickTotal": 7
+      },
+      {
+        "name": "碧波(Water)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      },
+      {
+        "name": "安戈尼亚(Fire)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      },
+      {
+        "name": "普萨玛忒(Water)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "索尼娅(Wind)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "赛克迈特(Fire)",
+        "winRate": 0.2667,
+        "pickTotal": 15
+      },
+      {
+        "name": "奥利弗(Wind)",
+        "winRate": 0.3333,
+        "pickTotal": 9
+      },
+      {
+        "name": "塞阿拉(Wind)",
+        "winRate": 0.3333,
+        "pickTotal": 12
+      },
+      {
+        "name": "巴耶克(Wind)",
+        "winRate": 0.3333,
+        "pickTotal": 9
+      }
+    ]
+  },
+  "29412": {
+    "name": "叶奈法(Fire)",
+    "good_partners": [
+      {
+        "name": "ID32314",
+        "winRate": 1.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "克雷格(Light)",
+        "winRate": 1.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "阿拉贡(Water)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "莱戈拉斯(Fire)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      },
+      {
+        "name": "布林沃克(Water)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "ID34213",
+        "winRate": 0.0,
+        "pickTotal": 6
+      },
+      {
+        "name": "维瓦切尔(Dark)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "约瑟芬(Water)",
+        "winRate": 0.2143,
+        "pickTotal": 14
+      },
+      {
+        "name": "ID25915",
+        "winRate": 0.25,
+        "pickTotal": 4
+      },
+      {
+        "name": "我妻善逸(Dark)",
+        "winRate": 0.25,
+        "pickTotal": 8
+      }
+    ]
+  },
+  "25115": {
+    "name": "隐形鬼(Dark)",
+    "good_partners": [
+      {
+        "name": "我妻善逸(Dark)",
+        "winRate": 0.8571,
+        "pickTotal": 14
+      },
+      {
+        "name": "奥克阿诺斯(Fire)",
+        "winRate": 0.8333,
+        "pickTotal": 12
+      },
+      {
+        "name": "拉米埃拉(Water)",
+        "winRate": 0.7895,
+        "pickTotal": 19
+      },
+      {
+        "name": "特里克斯(Fire)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      },
+      {
+        "name": "有雾(Light)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "莱戈拉斯(Fire)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "万克里夫(Dark)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "莱利(Wind)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "阿卡洛玛(Light)",
+        "winRate": 0.25,
+        "pickTotal": 4
+      },
+      {
+        "name": "娜娜(Water)",
+        "winRate": 0.25,
+        "pickTotal": 4
+      }
+    ]
+  },
+  "25712": {
+    "name": "卡洛斯(Fire)",
+    "good_partners": [
+      {
+        "name": "艾沃尔(Dark)",
+        "winRate": 0.8182,
+        "pickTotal": 22
+      },
+      {
+        "name": "黛安娜(Wind)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "ID17914",
+        "winRate": 0.75,
+        "pickTotal": 4
+      },
+      {
+        "name": "五条悟(Light)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      },
+      {
+        "name": "赛克迈特(Fire)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "阿纳贝尔(Water)",
+        "winRate": 0.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "奥利弗(Wind)",
+        "winRate": 0.0,
+        "pickTotal": 6
+      },
+      {
+        "name": "ID31914",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "阿拉贡(Water)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "奥伯龙(Light)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      }
+    ]
+  },
+  "25613": {
+    "name": "莱利(Wind)",
+    "good_partners": [
+      {
+        "name": "莱戈拉斯(Fire)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "奥利弗(Wind)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "卡珊德拉(Fire)",
+        "winRate": 0.6667,
+        "pickTotal": 6
+      },
+      {
+        "name": "德瓦拉扎(Dark)",
+        "winRate": 0.6471,
+        "pickTotal": 17
+      },
+      {
+        "name": "厄吕西翁(Wind)",
+        "winRate": 0.6429,
+        "pickTotal": 14
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "米纳托(Water)",
+        "winRate": 0.1818,
+        "pickTotal": 11
+      },
+      {
+        "name": "宾丹(Fire)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "隐形鬼(Dark)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "保罗·菲尼克斯(Wind)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "道满(Dark)",
+        "winRate": 0.25,
+        "pickTotal": 8
+      }
+    ]
+  },
+  "34714": {
+    "name": "莱戈拉斯(Light)",
+    "good_partners": [
+      {
+        "name": "伏黑惠(Dark)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "斯米切尔(Wind)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "特里同(Wind)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      },
+      {
+        "name": "加德斯(Dark)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      },
+      {
+        "name": "ID30715",
+        "winRate": 0.75,
+        "pickTotal": 4
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "妮克丝(Dark)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "静(Water)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "塞阿拉(Wind)",
+        "winRate": 0.25,
+        "pickTotal": 4
+      },
+      {
+        "name": "齐天大圣(Water)",
+        "winRate": 0.25,
+        "pickTotal": 24
+      },
+      {
+        "name": "吉娜(Dark)",
+        "winRate": 0.2857,
+        "pickTotal": 7
+      }
+    ]
+  },
+  "29111": {
+    "name": "拉玛尔和朱迪亚(Water)",
+    "good_partners": [
+      {
+        "name": "道格拉斯(Fire)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "ID32211",
+        "winRate": 0.7778,
+        "pickTotal": 9
+      },
+      {
+        "name": "伊休鲁(Light)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      },
+      {
+        "name": "玛莎(Fire)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      },
+      {
+        "name": "别西卜(Dark)",
+        "winRate": 0.75,
+        "pickTotal": 16
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "孙行者(Wind)",
+        "winRate": 0.0,
+        "pickTotal": 7
+      },
+      {
+        "name": "法尔赞亚(Water)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "机器人-代号92(Wind)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "阿纳贝尔(Water)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "达佛涅斯(Fire)",
+        "winRate": 0.2222,
+        "pickTotal": 9
+      }
+    ]
+  },
+  "27513": {
+    "name": "巴耶克(Wind)",
+    "good_partners": [
+      {
+        "name": "朱丽安(Light)",
+        "winRate": 1.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "别西卜(Dark)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      },
+      {
+        "name": "尚阳(Light)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      },
+      {
+        "name": "碧波(Water)",
+        "winRate": 0.75,
+        "pickTotal": 8
+      },
+      {
+        "name": "巴耶克(Fire)",
+        "winRate": 0.75,
+        "pickTotal": 8
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "米纳托(Water)",
+        "winRate": 0.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "美猴王(Fire)",
+        "winRate": 0.1111,
+        "pickTotal": 9
+      },
+      {
+        "name": "尼克斯(Dark)",
+        "winRate": 0.2105,
+        "pickTotal": 19
+      },
+      {
+        "name": "伊休鲁(Light)",
+        "winRate": 0.25,
+        "pickTotal": 4
+      },
+      {
+        "name": "ID17014",
+        "winRate": 0.25,
+        "pickTotal": 4
+      }
+    ]
+  },
+  "16612": {
+    "name": "莱卡(Fire)",
+    "good_partners": [
+      {
+        "name": "庞多斯(Light)",
+        "winRate": 1.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "钉崎野蔷薇(Light)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "朱丽安(Light)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "莱戈拉斯(Fire)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "五条悟(Light)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "吉娜(Dark)",
+        "winRate": 0.0909,
+        "pickTotal": 11
+      },
+      {
+        "name": "吉瓦拉(Water)",
+        "winRate": 0.1429,
+        "pickTotal": 7
+      },
+      {
+        "name": "ID15035",
+        "winRate": 0.1429,
+        "pickTotal": 7
+      },
+      {
+        "name": "钉崎野蔷薇(Wind)",
+        "winRate": 0.1429,
+        "pickTotal": 7
+      },
+      {
+        "name": "克里斯蒂娜(Wind)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      }
+    ]
+  },
+  "25012": {
+    "name": "巴卫(Fire)",
+    "good_partners": [
+      {
+        "name": "ID25215",
+        "winRate": 0.8571,
+        "pickTotal": 7
+      },
+      {
+        "name": "雷奥(Wind)",
+        "winRate": 0.8571,
+        "pickTotal": 7
+      },
+      {
+        "name": "ID26815",
+        "winRate": 0.75,
+        "pickTotal": 16
+      },
+      {
+        "name": "五条悟(Dark)",
+        "winRate": 0.7143,
+        "pickTotal": 7
+      },
+      {
+        "name": "ID16814",
+        "winRate": 0.7143,
+        "pickTotal": 7
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "塞阿拉(Wind)",
+        "winRate": 0.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "六耳猕猴(Dark)",
+        "winRate": 0.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "朱诺(Fire)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "钉崎野蔷薇(Wind)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "奈芙蒂斯(Dark)",
+        "winRate": 0.25,
+        "pickTotal": 4
+      }
+    ]
+  },
+  "33112": {
+    "name": "风间仁(Fire)",
+    "good_partners": [
+      {
+        "name": "卡纳尔(Fire)",
+        "winRate": 1.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "卡珊德拉(Fire)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "卢西亚(Fire)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "阿纳贝尔(Water)",
+        "winRate": 0.8,
+        "pickTotal": 10
+      },
+      {
+        "name": "六耳猕猴(Dark)",
+        "winRate": 0.75,
+        "pickTotal": 8
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "埃莉诺(Light)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "我妻善逸(Dark)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "艳红(Light)",
+        "winRate": 0.25,
+        "pickTotal": 4
+      },
+      {
+        "name": "保罗·菲尼克斯(Fire)",
+        "winRate": 0.25,
+        "pickTotal": 4
+      },
+      {
+        "name": "西尔弗(Light)",
+        "winRate": 0.25,
+        "pickTotal": 4
+      }
+    ]
+  },
+  "23514": {
+    "name": "娜瑞莎(Light)",
+    "good_partners": [
+      {
+        "name": "泽拉图(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "迈尔斯(Water)",
+        "winRate": 1.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "维阿杰特(Light)",
+        "winRate": 1.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "维罗妮卡(Light)",
+        "winRate": 0.8571,
+        "pickTotal": 7
+      },
+      {
+        "name": "阿拉贡(Water)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "ID19214",
+        "winRate": 0.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "六耳猕猴(Dark)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "尼克斯(Dark)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "维瓦切尔(Dark)",
+        "winRate": 0.2222,
+        "pickTotal": 9
+      },
+      {
+        "name": "ID22915",
+        "winRate": 0.25,
+        "pickTotal": 4
+      }
+    ]
+  },
+  "25311": {
+    "name": "迈尔斯(Water)",
+    "good_partners": [
+      {
+        "name": "娜瑞莎(Light)",
+        "winRate": 1.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "哈索尔(Wind)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "德瓦拉扎(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "嘴平伊之助(Water)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "伽倪墨得斯(Wind)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "ID18915",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "嘴平伊之助(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 6
+      },
+      {
+        "name": "妮克丝(Dark)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "娜娜(Water)",
+        "winRate": 0.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "雷奥(Wind)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      }
+    ]
+  },
+  "17915": {
+    "name": "克拉卡(Dark)",
+    "good_partners": [
+      {
+        "name": "杰尼舍克(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "ID28914",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "达佛涅斯(Fire)",
+        "winRate": 1.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "哈索尔(Wind)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "道格拉斯(Fire)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "ID24513",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "ID29215",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "厄吕西翁(Wind)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "ID19013",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "ID31814",
+        "winRate": 0.0,
+        "pickTotal": 3
+      }
+    ]
+  },
+  "32111": {
+    "name": "嘴平伊之助(Water)",
+    "good_partners": [
+      {
+        "name": "迈尔斯(Water)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "伊莲(Water)",
+        "winRate": 1.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "摩尔(Water)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "蚩尤(Fire)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "玛莎(Fire)",
+        "winRate": 0.8571,
+        "pickTotal": 7
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "ID19214",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "卡珊德拉(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "雨师(Water)",
+        "winRate": 0.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "西尔弗(Light)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "艾德娜(Wind)",
+        "winRate": 0.125,
+        "pickTotal": 8
+      }
+    ]
+  },
+  "30315": {
+    "name": "五条悟(Dark)",
+    "good_partners": [
+      {
+        "name": "ID17911",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "阿拉贡(Water)",
+        "winRate": 1.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "钉崎野蔷薇(Light)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "维罗妮卡(Light)",
+        "winRate": 1.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "积云(Fire)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "科瓦尔西(Light)",
+        "winRate": 0.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "艾沃尔(Dark)",
+        "winRate": 0.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "朱诺(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "嘴平伊之助(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "索尼娅(Wind)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      }
+    ]
+  },
+  "27215": {
+    "name": "杰尼舍克(Dark)",
+    "good_partners": [
+      {
+        "name": "克拉卡(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "艾拉(Light)",
+        "winRate": 0.8571,
+        "pickTotal": 7
+      },
+      {
+        "name": "艾沃尔(Dark)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "汉(Dark)",
+        "winRate": 0.7692,
+        "pickTotal": 13
+      },
+      {
+        "name": "克雷格(Light)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "克里斯蒂娜(Wind)",
+        "winRate": 0.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "奥皮纳(Wind)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "基德昂(Water)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "嘴平伊之助(Fire)",
+        "winRate": 0.1429,
+        "pickTotal": 7
+      },
+      {
+        "name": "贝拉穆斯(Dark)",
+        "winRate": 0.25,
+        "pickTotal": 8
+      }
+    ]
+  },
+  "33312": {
+    "name": "保罗·菲尼克斯(Fire)",
+    "good_partners": [
+      {
+        "name": "ID17412",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "尚阳(Light)",
+        "winRate": 0.75,
+        "pickTotal": 8
+      },
+      {
+        "name": "法尔赞亚(Water)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      },
+      {
+        "name": "阿纳贝尔(Water)",
+        "winRate": 0.7143,
+        "pickTotal": 7
+      },
+      {
+        "name": "莱玛(Light)",
+        "winRate": 0.675,
+        "pickTotal": 40
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "机器人-代号92(Wind)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "艾拉(Light)",
+        "winRate": 0.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "云师(Dark)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "朱丽安(Light)",
+        "winRate": 0.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "艳红(Light)",
+        "winRate": 0.0,
+        "pickTotal": 4
+      }
+    ]
+  },
+  "14715": {
+    "name": "加德斯(Dark)",
+    "good_partners": [
+      {
+        "name": "ID13811",
+        "winRate": 1.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "ID27711",
+        "winRate": 0.8571,
+        "pickTotal": 7
+      },
+      {
+        "name": "嘴平伊之助(Fire)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "贝拉穆斯(Dark)",
+        "winRate": 0.8,
+        "pickTotal": 10
+      },
+      {
+        "name": "法尔赞亚(Water)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "ID26814",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "安戈尼亚(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 7
+      },
+      {
+        "name": "斯米切尔(Wind)",
+        "winRate": 0.25,
+        "pickTotal": 8
+      },
+      {
+        "name": "艾沃尔(Light)",
+        "winRate": 0.3333,
+        "pickTotal": 6
+      },
+      {
+        "name": "约瑟芬(Water)",
+        "winRate": 0.3333,
+        "pickTotal": 15
+      }
+    ]
+  },
+  "29114": {
+    "name": "米尔和格拉西亚(Light)",
+    "good_partners": [
+      {
+        "name": "道格拉斯(Fire)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "埃鲁迪亚(Light)",
+        "winRate": 1.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "妮克丝(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "叶奈法(Fire)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "ID14614",
+        "winRate": 0.8889,
+        "pickTotal": 9
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "孙行者(Wind)",
+        "winRate": 0.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "花郎(Light)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "凡妮莎(Fire)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "有雾(Light)",
+        "winRate": 0.25,
+        "pickTotal": 4
+      },
+      {
+        "name": "莱克多尔(Dark)",
+        "winRate": 0.25,
+        "pickTotal": 4
+      }
+    ]
+  },
+  "28313": {
+    "name": "沙克拉(Wind)",
+    "good_partners": [
+      {
+        "name": "尼克斯(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 7
+      },
+      {
+        "name": "斯米切尔(Wind)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "我妻善逸(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "安伯(Water)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "ID13811",
+        "winRate": 0.75,
+        "pickTotal": 4
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "蚩尤(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "甘道夫(Water)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "朱诺(Fire)",
+        "winRate": 0.1667,
+        "pickTotal": 12
+      },
+      {
+        "name": "阿拉贡(Water)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "巴卫(Fire)",
+        "winRate": 0.25,
+        "pickTotal": 4
+      }
+    ]
+  },
+  "31915": {
+    "name": "灶门祢豆子(Dark)",
+    "good_partners": [
+      {
+        "name": "佩特(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "法尔赞亚(Water)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "萨加尔(Wind)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "卡珊德拉(Fire)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "韦拉斯卡(Dark)",
+        "winRate": 0.7778,
+        "pickTotal": 18
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "安戈尼亚(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "维罗妮卡(Light)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "吉瓦拉(Water)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "黛安娜(Wind)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "奥皮纳(Wind)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      }
+    ]
+  },
+  "27212": {
+    "name": "吉马(Fire)",
+    "good_partners": [
+      {
+        "name": "安戈尼亚(Fire)",
+        "winRate": 1.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "阿贝罗(Water)",
+        "winRate": 0.8571,
+        "pickTotal": 7
+      },
+      {
+        "name": "尼克斯(Dark)",
+        "winRate": 0.8182,
+        "pickTotal": 11
+      },
+      {
+        "name": "贝拉爵日(Fire)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "艾沃尔(Dark)",
+        "winRate": 0.7778,
+        "pickTotal": 9
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "巴卫(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "ID34415",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "晴明(Light)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "泰莎丽恩(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "斯米切尔(Wind)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      }
+    ]
+  },
+  "21311": {
+    "name": "里诺(Water)",
+    "good_partners": [
+      {
+        "name": "科瓦尔西(Light)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "ID13413",
+        "winRate": 0.6667,
+        "pickTotal": 3
+      },
+      {
+        "name": "ID34012",
+        "winRate": 0.6667,
+        "pickTotal": 3
+      },
+      {
+        "name": "伏黑惠(Dark)",
+        "winRate": 0.6667,
+        "pickTotal": 3
+      },
+      {
+        "name": "维阿杰特(Light)",
+        "winRate": 0.6538,
+        "pickTotal": 26
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "阿拉贡(Dark)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "厄吕西翁(Wind)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "吉瓦拉(Water)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "约瑟芬(Water)",
+        "winRate": 0.0,
+        "pickTotal": 6
+      },
+      {
+        "name": "伏黑惠(Fire)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      }
+    ]
+  },
+  "19212": {
+    "name": "泰莎丽恩(Fire)",
+    "good_partners": [
+      {
+        "name": "碧波(Water)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "别西卜(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "韦拉斯卡(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "莱利(Wind)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "朱诺(Fire)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "黛安娜(Wind)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "娜娜(Water)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "吉马(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "耶格(Light)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "ID17412",
+        "winRate": 0.1667,
+        "pickTotal": 12
+      }
+    ]
+  },
+  "20513": {
+    "name": "哈索尔(Wind)",
+    "good_partners": [
+      {
+        "name": "卡埃尔和拉诺亚(Fire)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "迈尔斯(Water)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "贝拉穆斯(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "静(Water)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "蚩尤(Fire)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "莱克多尔(Dark)",
+        "winRate": 0.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "科瓦尔西(Light)",
+        "winRate": 0.125,
+        "pickTotal": 8
+      },
+      {
+        "name": "厄吕西翁(Wind)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "泰莎丽恩(Fire)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "艾拉(Light)",
+        "winRate": 0.25,
+        "pickTotal": 4
+      }
+    ]
+  },
+  "25015": {
+    "name": "道满(Dark)",
+    "good_partners": [
+      {
+        "name": "阿卡洛玛(Light)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "花郎(Light)",
+        "winRate": 0.8571,
+        "pickTotal": 7
+      },
+      {
+        "name": "艳红(Light)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "奥皮纳(Wind)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "耶格(Light)",
+        "winRate": 0.75,
+        "pickTotal": 8
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "贝拉穆斯(Dark)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "ID26915",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "伊休鲁(Light)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "ID23111",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "黛安娜(Wind)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      }
+    ]
+  },
+  "27512": {
+    "name": "巴耶克(Fire)",
+    "good_partners": [
+      {
+        "name": "ID22915",
+        "winRate": 1.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "别西卜(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "晴明(Light)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "耶格(Light)",
+        "winRate": 1.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "六耳猕猴(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "贝拉穆斯(Dark)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "ID27515",
+        "winRate": 0.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "黛安娜(Wind)",
+        "winRate": 0.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "积云(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "布林沃克(Water)",
+        "winRate": 0.0,
+        "pickTotal": 7
+      }
+    ]
+  },
+  "13814": {
+    "name": "阿卡洛玛(Light)",
+    "good_partners": [
+      {
+        "name": "道满(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "ID30714",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "齐天大圣(Water)",
+        "winRate": 0.8182,
+        "pickTotal": 11
+      },
+      {
+        "name": "黛安娜(Wind)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "ID19614",
+        "winRate": 0.8,
+        "pickTotal": 5
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "ID17014",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "罗拉(Light)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "美猴王(Fire)",
+        "winRate": 0.1429,
+        "pickTotal": 7
+      },
+      {
+        "name": "花郎(Light)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "嘴平伊之助(Fire)",
+        "winRate": 0.25,
+        "pickTotal": 4
+      }
+    ]
+  },
+  "13815": {
+    "name": "特里妮蒂(Dark)",
+    "good_partners": [
+      {
+        "name": "积云(Fire)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "妮娜·威廉姆斯(Light)",
+        "winRate": 0.8,
+        "pickTotal": 10
+      },
+      {
+        "name": "江海(Water)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "奈芙蒂斯(Dark)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "ID24514",
+        "winRate": 0.7222,
+        "pickTotal": 18
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "别西卜(Dark)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "奥克阿诺斯(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "吉娜(Dark)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "摩尔(Water)",
+        "winRate": 0.25,
+        "pickTotal": 4
+      },
+      {
+        "name": "维罗妮卡(Light)",
+        "winRate": 0.25,
+        "pickTotal": 4
+      }
+    ]
+  },
+  "26111": {
+    "name": "安伯(Water)",
+    "good_partners": [
+      {
+        "name": "海伦娜(Fire)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "沙克拉(Wind)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "ID20514",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "积云(Fire)",
+        "winRate": 0.7647,
+        "pickTotal": 17
+      },
+      {
+        "name": "克里斯蒂娜(Wind)",
+        "winRate": 0.7,
+        "pickTotal": 10
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "ID29411",
+        "winRate": 0.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "奥利弗(Wind)",
+        "winRate": 0.1,
+        "pickTotal": 10
+      },
+      {
+        "name": "阿纳贝尔(Water)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "ID17914",
+        "winRate": 0.2857,
+        "pickTotal": 7
+      },
+      {
+        "name": "晴明(Light)",
+        "winRate": 0.3333,
+        "pickTotal": 3
+      }
+    ]
+  },
+  "18913": {
+    "name": "缇娜(Wind)",
+    "good_partners": [
+      {
+        "name": "万克里夫(Dark)",
+        "winRate": 0.75,
+        "pickTotal": 8
+      },
+      {
+        "name": "伏黑惠(Dark)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      },
+      {
+        "name": "ID17911",
+        "winRate": 0.7143,
+        "pickTotal": 7
+      },
+      {
+        "name": "阿拉贡(Dark)",
+        "winRate": 0.6667,
+        "pickTotal": 3
+      },
+      {
+        "name": "ID24514",
+        "winRate": 0.6667,
+        "pickTotal": 3
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "奥克阿诺斯(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "ID32114",
+        "winRate": 0.1429,
+        "pickTotal": 7
+      },
+      {
+        "name": "约瑟芬(Water)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "维罗妮卡(Light)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "莱拉(Wind)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      }
+    ]
+  },
+  "21114": {
+    "name": "奥伯龙(Light)",
+    "good_partners": [
+      {
+        "name": "ID26115",
+        "winRate": 0.8182,
+        "pickTotal": 11
+      },
+      {
+        "name": "齐天大圣(Water)",
+        "winRate": 0.8182,
+        "pickTotal": 11
+      },
+      {
+        "name": "克雷格(Light)",
+        "winRate": 0.7778,
+        "pickTotal": 9
+      },
+      {
+        "name": "艾沃尔(Dark)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      },
+      {
+        "name": "科瓦尔西(Light)",
+        "winRate": 0.6923,
+        "pickTotal": 13
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "ID25314",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "ID26814",
+        "winRate": 0.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "达佛涅斯(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "钉崎野蔷薇(Wind)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "安戈尼亚(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      }
+    ]
+  },
+  "14414": {
+    "name": "杰拉斯(Light)",
+    "good_partners": [
+      {
+        "name": "埃莉诺(Light)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      },
+      {
+        "name": "乔(Water)",
+        "winRate": 0.6667,
+        "pickTotal": 3
+      },
+      {
+        "name": "凡妮莎(Fire)",
+        "winRate": 0.6176,
+        "pickTotal": 34
+      },
+      {
+        "name": "道格拉斯(Fire)",
+        "winRate": 0.6,
+        "pickTotal": 5
+      },
+      {
+        "name": "伏黑惠(Dark)",
+        "winRate": 0.5714,
+        "pickTotal": 28
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "ID24514",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "赛克迈特(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "吉瓦拉(Water)",
+        "winRate": 0.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "五条悟(Light)",
+        "winRate": 0.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "塞阿拉(Wind)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      }
+    ]
+  },
+  "28612": {
+    "name": "布洛迪亚(Fire)",
+    "good_partners": [
+      {
+        "name": "约瑟芬(Water)",
+        "winRate": 1.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "黛安娜(Wind)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      },
+      {
+        "name": "叶奈法(Fire)",
+        "winRate": 0.75,
+        "pickTotal": 8
+      },
+      {
+        "name": "宾丹(Fire)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      },
+      {
+        "name": "泽拉图(Dark)",
+        "winRate": 0.6667,
+        "pickTotal": 6
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "甘道夫(Water)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "韦拉斯卡(Dark)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "乔(Water)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "艾德娜(Wind)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "伊休鲁(Light)",
+        "winRate": 0.1111,
+        "pickTotal": 9
+      }
+    ]
+  },
+  "30311": {
+    "name": "五条悟(Water)",
+    "good_partners": [
+      {
+        "name": "ID23111",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "德瓦拉扎(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "美猴王(Fire)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "法尔赞亚(Water)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      },
+      {
+        "name": "保罗·菲尼克斯(Wind)",
+        "winRate": 0.6667,
+        "pickTotal": 3
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "莱戈拉斯(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "积云(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "道格拉斯(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "保罗·菲尼克斯(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "ID34213",
+        "winRate": 0.0,
+        "pickTotal": 3
+      }
+    ]
+  },
+  "25413": {
+    "name": "机器人-代号92(Wind)",
+    "good_partners": [
+      {
+        "name": "阿拉贡(Dark)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      },
+      {
+        "name": "罗拉(Light)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      },
+      {
+        "name": "吉娜(Dark)",
+        "winRate": 0.7143,
+        "pickTotal": 14
+      },
+      {
+        "name": "ID23713",
+        "winRate": 0.7143,
+        "pickTotal": 7
+      },
+      {
+        "name": "米尔和格拉西亚(Light)",
+        "winRate": 0.7,
+        "pickTotal": 10
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "保罗·菲尼克斯(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "约瑟芬(Water)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "ID17911",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "积云(Fire)",
+        "winRate": 0.1765,
+        "pickTotal": 17
+      },
+      {
+        "name": "赛克迈特(Fire)",
+        "winRate": 0.1818,
+        "pickTotal": 11
+      }
+    ]
+  },
+  "24515": {
+    "name": "万克里夫(Dark)",
+    "good_partners": [
+      {
+        "name": "ID16814",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "宾丹(Fire)",
+        "winRate": 1.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "莱玛(Light)",
+        "winRate": 1.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "德瓦拉扎(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 6
+      },
+      {
+        "name": "维阿杰特(Light)",
+        "winRate": 0.8571,
+        "pickTotal": 7
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "有雾(Light)",
+        "winRate": 0.1429,
+        "pickTotal": 7
+      },
+      {
+        "name": "隐形鬼(Dark)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "摩尔(Water)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "灶门祢豆子(Fire)",
+        "winRate": 0.2857,
+        "pickTotal": 7
+      },
+      {
+        "name": "莱克多尔(Dark)",
+        "winRate": 0.3333,
+        "pickTotal": 3
+      }
+    ]
+  },
+  "21113": {
+    "name": "伽倪墨得斯(Wind)",
+    "good_partners": [
+      {
+        "name": "塞阿拉(Wind)",
+        "winRate": 1.0,
+        "pickTotal": 7
+      },
+      {
+        "name": "有雾(Light)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "迈尔斯(Water)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "莱拉(Wind)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "吉娜(Dark)",
+        "winRate": 0.8276,
+        "pickTotal": 29
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "灶门祢豆子(Fire)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "泰莎丽恩(Fire)",
+        "winRate": 0.25,
+        "pickTotal": 4
+      },
+      {
+        "name": "维阿杰特(Light)",
+        "winRate": 0.3333,
+        "pickTotal": 3
+      },
+      {
+        "name": "ID14612",
+        "winRate": 0.3333,
+        "pickTotal": 3
+      },
+      {
+        "name": "摩尔(Water)",
+        "winRate": 0.3333,
+        "pickTotal": 3
+      }
+    ]
+  },
+  "16113": {
+    "name": "夏洛特(Wind)",
+    "good_partners": [
+      {
+        "name": "云师(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "塞阿拉(Wind)",
+        "winRate": 0.875,
+        "pickTotal": 8
+      },
+      {
+        "name": "吉娜(Dark)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "积云(Fire)",
+        "winRate": 0.75,
+        "pickTotal": 12
+      },
+      {
+        "name": "艳红(Light)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "道格拉斯(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "尼克斯(Dark)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "奥利弗(Wind)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "费得海(Fire)",
+        "winRate": 0.2857,
+        "pickTotal": 7
+      },
+      {
+        "name": "莱拉(Wind)",
+        "winRate": 0.3333,
+        "pickTotal": 6
+      }
+    ]
+  },
+  "21512": {
+    "name": "海伦娜(Fire)",
+    "good_partners": [
+      {
+        "name": "安伯(Water)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "姬王(Wind)",
+        "winRate": 0.8333,
+        "pickTotal": 6
+      },
+      {
+        "name": "布林沃克(Water)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "法尔赞亚(Water)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "阿贝罗(Water)",
+        "winRate": 0.7778,
+        "pickTotal": 9
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "朱诺(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "伊休鲁(Light)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "阿拉贡(Dark)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "五条悟(Water)",
+        "winRate": 0.25,
+        "pickTotal": 4
+      },
+      {
+        "name": "孙行者(Wind)",
+        "winRate": 0.25,
+        "pickTotal": 4
+      }
+    ]
+  },
+  "19714": {
+    "name": "庞多斯(Light)",
+    "good_partners": [
+      {
+        "name": "特里同(Wind)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "布林沃克(Water)",
+        "winRate": 1.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "ID16814",
+        "winRate": 1.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "阿德里亚纳(Water)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "ID19415",
+        "winRate": 1.0,
+        "pickTotal": 3
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "玛莎(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "凡妮莎(Fire)",
+        "winRate": 0.1429,
+        "pickTotal": 7
+      },
+      {
+        "name": "黛安娜(Wind)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "钉崎野蔷薇(Wind)",
+        "winRate": 0.25,
+        "pickTotal": 4
+      },
+      {
+        "name": "ID10635",
+        "winRate": 0.3333,
+        "pickTotal": 3
+      }
+    ]
+  },
+  "33414": {
+    "name": "妮娜·威廉姆斯(Light)",
+    "good_partners": [
+      {
+        "name": "德瓦拉扎(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "正男(Water)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "特里妮蒂(Dark)",
+        "winRate": 0.8,
+        "pickTotal": 10
+      },
+      {
+        "name": "拉米埃拉(Water)",
+        "winRate": 0.7619,
+        "pickTotal": 21
+      },
+      {
+        "name": "耶格(Light)",
+        "winRate": 0.75,
+        "pickTotal": 8
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "积云(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "米纳托(Water)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "伏黑惠(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "齐天大圣(Water)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "韦拉斯卡(Dark)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      }
+    ]
+  },
+  "32115": {
+    "name": "嘴平伊之助(Dark)",
+    "good_partners": [
+      {
+        "name": "ID32211",
+        "winRate": 1.0,
+        "pickTotal": 5
+      },
+      {
+        "name": "韦拉斯卡(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "尼克斯(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "阿贝罗(Water)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "佩特(Dark)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "ID25215",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "奥利弗(Wind)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "吉马(Fire)",
+        "winRate": 0.1667,
+        "pickTotal": 6
+      },
+      {
+        "name": "ID22614",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "塞阿拉(Wind)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      }
+    ]
+  },
+  "30015": {
+    "name": "妮克丝(Dark)",
+    "good_partners": [
+      {
+        "name": "奈芙蒂斯(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "朱丽安(Light)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "米尔和格拉西亚(Light)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "西尔弗(Light)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "奥利弗(Wind)",
+        "winRate": 0.8182,
+        "pickTotal": 11
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "泽拉图(Dark)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "迈尔斯(Water)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "ID25615",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "莱戈拉斯(Light)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      },
+      {
+        "name": "五条悟(Water)",
+        "winRate": 0.2,
+        "pickTotal": 5
+      }
+    ]
+  },
+  "26811": {
+    "name": "阿德里亚纳(Water)",
+    "good_partners": [
+      {
+        "name": "庞多斯(Light)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "阿纳贝尔(Water)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "奥利弗(Wind)",
+        "winRate": 0.875,
+        "pickTotal": 8
+      },
+      {
+        "name": "ID29314",
+        "winRate": 0.8571,
+        "pickTotal": 7
+      },
+      {
+        "name": "蚩尤(Fire)",
+        "winRate": 0.8571,
+        "pickTotal": 7
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "阿拉贡(Water)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "克里斯蒂娜(Wind)",
+        "winRate": 0.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "江海(Water)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "莱拉(Wind)",
+        "winRate": 0.0714,
+        "pickTotal": 14
+      },
+      {
+        "name": "伊休鲁(Light)",
+        "winRate": 0.2222,
+        "pickTotal": 9
+      }
+    ]
+  },
+  "21211": {
+    "name": "碧波(Water)",
+    "good_partners": [
+      {
+        "name": "泰莎丽恩(Fire)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "费得海(Fire)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "维阿杰特(Light)",
+        "winRate": 1.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "约瑟芬(Water)",
+        "winRate": 0.8571,
+        "pickTotal": 14
+      },
+      {
+        "name": "贝拉穆斯(Dark)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "科瓦尔西(Light)",
+        "winRate": 0.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "贾德(Wind)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "安吉拉(Wind)",
+        "winRate": 0.0,
+        "pickTotal": 6
+      },
+      {
+        "name": "艾拉(Light)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "克里斯蒂娜(Wind)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      }
+    ]
+  },
+  "30014": {
+    "name": "西尔弗(Light)",
+    "good_partners": [
+      {
+        "name": "有雾(Light)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "凡妮莎(Fire)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "别西卜(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "妮克丝(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "蚩尤(Fire)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "ID25912",
+        "winRate": 0.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "ID23713",
+        "winRate": 0.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "特里妮蒂(Dark)",
+        "winRate": 0.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "嘴平伊之助(Water)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "ID17014",
+        "winRate": 0.0,
+        "pickTotal": 3
+      }
+    ]
+  },
+  "29115": {
+    "name": "扎德埃尔和艾皮亚(Dark)",
+    "good_partners": [
+      {
+        "name": "莱克多尔(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "伏黑惠(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "五条悟(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "米尔和格拉西亚(Light)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "塞阿拉(Wind)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "卡埃尔和拉诺亚(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "索尼娅(Wind)",
+        "winRate": 0.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "詹德拉(Water)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "ID32211",
+        "winRate": 0.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "美猴王(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 2
+      }
+    ]
+  },
+  "20415": {
+    "name": "特贝(Dark)",
+    "good_partners": [
+      {
+        "name": "吉瓦拉(Water)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "艳红(Light)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "月英(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "ID30415",
+        "winRate": 1.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "ID20711",
+        "winRate": 1.0,
+        "pickTotal": 2
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "奥克阿诺斯(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "奥皮纳(Wind)",
+        "winRate": 0.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "ID19013",
+        "winRate": 0.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "埃鲁迪亚(Light)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "摩尔(Water)",
+        "winRate": 0.0,
+        "pickTotal": 2
+      }
+    ]
+  },
+  "21215": {
+    "name": "沉影(Dark)",
+    "good_partners": [
+      {
+        "name": "嘴平伊之助(Fire)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "巴耶克(Fire)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "积云(Fire)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "别西卜(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "维阿杰特(Light)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "萨加尔(Wind)",
+        "winRate": 0.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "奈芙蒂斯(Dark)",
+        "winRate": 0.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "艾德娜(Wind)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "妮克丝(Dark)",
+        "winRate": 0.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "特里克斯(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 2
+      }
+    ]
+  },
+  "15711": {
+    "name": "布拉格(Water)",
+    "good_partners": [
+      {
+        "name": "米尔和格拉西亚(Light)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "ID34413",
+        "winRate": 1.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "德瓦拉扎(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "维瓦切尔(Dark)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      },
+      {
+        "name": "莱克多尔(Dark)",
+        "winRate": 0.7143,
+        "pickTotal": 7
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "阿贝罗(Water)",
+        "winRate": 0.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "五条悟(Light)",
+        "winRate": 0.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "泽拉图(Dark)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "基德昂(Water)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "我妻善逸(Dark)",
+        "winRate": 0.0,
+        "pickTotal": 2
+      }
+    ]
+  },
+  "33313": {
+    "name": "保罗·菲尼克斯(Wind)",
+    "good_partners": [
+      {
+        "name": "道格拉斯(Fire)",
+        "winRate": 1.0,
+        "pickTotal": 6
+      },
+      {
+        "name": "克雷格(Light)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "阿贝罗(Water)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "风间仁(Fire)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "特贝(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "ID25315",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "莱戈拉斯(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "别西卜(Dark)",
+        "winRate": 0.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "加德斯(Dark)",
+        "winRate": 0.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "ID34612",
+        "winRate": 0.0,
+        "pickTotal": 3
+      }
+    ]
+  },
+  "26812": {
+    "name": "卢西亚(Fire)",
+    "good_partners": [
+      {
+        "name": "灶门祢豆子(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "娜娜(Water)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "别西卜(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "风间仁(Fire)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      },
+      {
+        "name": "钉崎野蔷薇(Light)",
+        "winRate": 0.75,
+        "pickTotal": 4
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "米纳托(Water)",
+        "winRate": 0.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "德瓦拉扎(Dark)",
+        "winRate": 0.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "艾沃尔(Light)",
+        "winRate": 0.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "莱卡(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "灶门祢豆子(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 2
+      }
+    ]
+  },
+  "31314": {
+    "name": "莫尔泰拉(Light)",
+    "good_partners": [
+      {
+        "name": "我妻善逸(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "奥利弗(Wind)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "费得海(Fire)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "巴卫(Fire)",
+        "winRate": 1.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "ID17412",
+        "winRate": 1.0,
+        "pickTotal": 2
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "ID22614",
+        "winRate": 0.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "佩特(Dark)",
+        "winRate": 0.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "ID23111",
+        "winRate": 0.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "ID21515",
+        "winRate": 0.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "黛安娜(Wind)",
+        "winRate": 0.0,
+        "pickTotal": 2
+      }
+    ]
+  },
+  "18611": {
+    "name": "雨师(Water)",
+    "good_partners": [
+      {
+        "name": "玛莎(Fire)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "萨加尔(Wind)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "伊莲(Water)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "安吉拉(Wind)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "有雾(Light)",
+        "winRate": 0.8,
+        "pickTotal": 5
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "ID35011",
+        "winRate": 0.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "莱卡(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "塞阿拉(Wind)",
+        "winRate": 0.0,
+        "pickTotal": 4
+      },
+      {
+        "name": "詹德拉(Water)",
+        "winRate": 0.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "阿卡洛玛(Light)",
+        "winRate": 0.0,
+        "pickTotal": 2
+      }
+    ]
+  },
+  "26913": {
+    "name": "贾德(Wind)",
+    "good_partners": [
+      {
+        "name": "ID17412",
+        "winRate": 1.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "阿卡洛玛(Light)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "卡珊德拉(Fire)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "吉娜(Dark)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "吉马(Fire)",
+        "winRate": 1.0,
+        "pickTotal": 2
+      }
+    ],
+    "bad_partners": [
+      {
+        "name": "阿拉贡(Water)",
+        "winRate": 0.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "安戈尼亚(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "保罗·菲尼克斯(Fire)",
+        "winRate": 0.0,
+        "pickTotal": 2
+      },
+      {
+        "name": "奥皮纳(Wind)",
+        "winRate": 0.0,
+        "pickTotal": 3
+      },
+      {
+        "name": "别西卜(Dark)",
+        "winRate": 0.0,
+        "pickTotal": 2
+      }
+    ]
+  }
+}
